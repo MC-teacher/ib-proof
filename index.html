@@ -96,782 +96,783 @@ main{max-width:940px;margin:0 auto;padding:36px 18px 100px}
 <header>
   <div class="badge">5</div>
   <h1>Mathematical Proof</h1>
-  <p>IB Mathematics Higher Level &nbsp;·&nbsp; Chapter 5 · 전문제 수록</p>
+  <p>IB Mathematics Higher Level &nbsp;·&nbsp; Chapter 5 · All Problems Included</p>
 </header>
 <nav class="nav">
-  <div class="tab on" onclick="show('ov')">📖 개요</div>
-  <div class="tab" onclick="show('5a')">5A 귀납법 (35)</div>
-  <div class="tab" onclick="show('5b')">5B 귀류법 (12)</div>
-  <div class="tab" onclick="show('5c')">5C 반례 (14)</div>
+  <div class="tab on" onclick="show('ov')">📖 Overview</div>
+  <div class="tab" onclick="show('5a')">5A Induction (35)</div>
+  <div class="tab" onclick="show('5b')">5B Contradiction (12)</div>
+  <div class="tab" onclick="show('5c')">5C Counterexample (14)</div>
   <div class="tab" onclick="show('mx')">🌀 Mixed (35)</div>
 </nav>
 <main>
 
 <!-- ════════════════════ OVERVIEW ════════════════════ -->
 <div class="sec on" id="s-ov">
-  <div class="shd"><div class="si sim">📐</div><div><div class="stit">Chapter 5 Overview</div><div class="ssub">세 가지 증명 방법 · 전문제 수록</div></div></div>
+  <div class="shd"><div class="si sim">📐</div><div><div class="stit">Chapter 5 Overview</div><div class="ssub">Three proof methods · All Problems Included</div></div></div>
   <div class="og">
-    <div class="oc" onclick="show('5a')"><div class="oi">🔗</div><div class="ot">5A · Proof by Induction</div><div class="od">n=1 확인 → n=k 가정 → n=k+1 증명</div><div class="oc2">35문제 전체</div></div>
-    <div class="oc" onclick="show('5b')"><div class="oi">⚡</div><div class="ot">5B · Proof by Contradiction</div><div class="od">거짓 가정 → 모순 도출 → 참</div><div class="oc2">12문제 전체</div></div>
-    <div class="oc" onclick="show('5c')"><div class="oi">🎯</div><div class="ot">5C · Disproof by Counterexample</div><div class="od">단 하나의 반례로 명제 반증</div><div class="oc2">14문제 전체</div></div>
-    <div class="oc" onclick="show('mx')"><div class="oi">🌀</div><div class="ot">Mixed Practice</div><div class="od">종합 · IB 기출 다수 포함</div><div class="oc2">35문제 전체</div></div>
+    <div class="oc" onclick="show('5a')"><div class="oi">🔗</div><div class="ot">5A · Proof by Induction</div><div class="od">Base case → Inductive hypothesis → Inductive step</div><div class="oc2">35 problems</div></div>
+    <div class="oc" onclick="show('5b')"><div class="oi">⚡</div><div class="ot">5B · Proof by Contradiction</div><div class="od">Assume false → derive contradiction → conclude true</div><div class="oc2">12 problems</div></div>
+    <div class="oc" onclick="show('5c')"><div class="oi">🎯</div><div class="ot">5C · Disproof by Counterexample</div><div class="od">Disprove a statement with a single counterexample</div><div class="oc2">14 problems</div></div>
+    <div class="oc" onclick="show('mx')"><div class="oi">🌀</div><div class="ot">Mixed Practice</div><div class="od">Mixed · Many IB past paper questions </div><div class="oc2">35 problems</div></div>
   </div>
   <div class="thy ti"><h3>Key Point 5.1 — Mathematical Induction</h3>
-    <p>양의 정수 n에 관한 명제 P(n)에 대해:</p>
-    <div class="srow"><span class="sb sB">1단계</span><span>P(1)이 참임을 직접 확인한다.</span></div>
-    <div class="srow"><span class="sb sA">2단계</span><span>P(k)가 참이라 가정하고, P(k+1)도 참임을 증명한다.</span></div>
-    <div class="srow"><span class="sb sC">결론</span><span>두 조건이 성립하면 P(n)은 모든 양의 정수 n에 대해 참이다.</span></div>
+    <p>For a statement P(n) about positive integers n:</p>
+    <div class="srow"><span class="sb sB">Step 1</span><span>Show P(1) is true by direct calculation.</span></div>
+    <div class="srow"><span class="sb sA">Step 2</span><span>Assume P(k) is true and prove that P(k+1) is also true.</span></div>
+    <div class="srow"><span class="sb sC">Conclude</span><span>If both steps hold, P(n) is true for all positive integers n.</span></div>
   </div>
 </div>
 
-<!-- ════════════════════ EXERCISE 5A (35문제) ════════════════════ -->
+<!-- ════════════════════ EXERCISE 5A (35 problems) ════════════════════ -->
 <div class="sec" id="s-5a">
-  <div class="shd"><div class="si sia">🔗</div><div><div class="stit">Exercise 5A · Proof by Induction</div><div class="ssub">수학적 귀납법 · 35문제 전체</div></div></div>
-  <div class="thy ti"><h3>귀납법 4단계 구조</h3>
-    <div class="srow"><span class="sb sB">Base</span><span>n=1(또는 0)에서 LHS=RHS 직접 계산.</span></div>
-    <div class="srow"><span class="sb sA">Assume</span><span>n=k에서 성립한다고 가정하고, 그 식을 정확히 쓴다.</span></div>
-    <div class="srow"><span class="sb sK">n=k+1</span><span>가정식을 이용해 n=k+1 식을 유도한다.</span></div>
-    <div class="srow"><span class="sb sC">결론</span><span>"true for all n∈ℤ⁺ by the principle of mathematical induction."</span></div>
+  <div class="shd"><div class="si sia">🔗</div><div><div class="stit">Exercise 5A · Proof by Induction</div><div class="ssub">Mathematical Induction · All 35 problems</div></div></div>
+  <div class="thy ti"><h3>Four-Step Structure of Mathematical Induction</h3>
+    <div class="srow"><span class="sb sB">Base</span><span>Verify LHS=RHS directly at n=1 (or n=0).</span></div>
+    <div class="srow"><span class="sb sA">Assume</span><span>Assume the statement holds for n=k and write down exactly what this means.</span></div>
+    <div class="srow"><span class="sb sK">n=k+1</span><span>Use the hypothesis to derive the statement for n=k+1.</span></div>
+    <div class="srow"><span class="sb sC">Conclude</span><span>"true for all n∈ℤ⁺ by the principle of mathematical induction."</span></div>
   </div>
-  <div class="pw"><div class="pl" id="pl-5a">0 / 35 문제 확인</div><div class="pt"><div class="pb" id="pb-5a"></div></div></div>
+  <div class="pw"><div class="pl" id="pl-5a">0 / 35 solved</div><div class="pt"><div class="pb" id="pb-5a"></div></div></div>
 
-  <div class="div">📊 급수 (Series)</div>
+  <div class="div">📊 Series</div>
 
   <div class="pc" id="c-5a-1"><div class="ph" onclick="tog('5a-1')"><span class="qn qi">Q1</span><div class="pt2"><span class="tg ts">Series</span> Show that \(1^3+2^3+\cdots+n^3=\dfrac{n^2(n+1)^2}{4}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-1',this)">🔒 정답 보기</button><div class="ab" id="a-5a-1"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-1',this)">🔒 Show Solution</button><div class="ab" id="a-5a-1"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: LHS=1, RHS=\(\frac{1\cdot4}{4}=1\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(1^3+\cdots+k^3=\frac{k^2(k+1)^2}{4}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k^2(k+1)^2}{4}+(k+1)^3=\frac{(k+1)^2(k^2+4k+4)}{4}=\frac{(k+1)^2(k+2)^2}{4}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-2"><div class="ph" onclick="tog('5a-2')"><span class="qn qi">Q2</span><div class="pt2"><span class="tg ts">Series</span> Prove \(1\times3+2\times4+\cdots+n(n+2)=\dfrac{n(n+1)(2n+7)}{6}\) for all \(n\in\mathbb{Z}^+\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-2',this)">🔒 정답 보기</button><div class="ab" id="a-5a-2"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-2',this)">🔒 Show Solution</button><div class="ab" id="a-5a-2"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 3=\(\frac{1\cdot2\cdot9}{6}=3\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\sum_{r=1}^{k}r(r+2)=\frac{k(k+1)(2k+7)}{6}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k(k+1)(2k+7)}{6}+(k+1)(k+3)=\frac{(k+1)[k(2k+7)+6(k+3)]}{6}=\frac{(k+1)(2k^2+13k+18)}{6}=\frac{(k+1)(k+2)(2k+9)}{6}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-3"><div class="ph" onclick="tog('5a-3')"><span class="qn qi">Q3</span><div class="pt2"><span class="tg ts">Series</span> Prove by induction that \(\displaystyle\sum_{r=1}^{n}r^2(r+1)=\dfrac{n(n+1)(n+2)(3n+1)}{12}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-3',this)">🔒 정답 보기</button><div class="ab" id="a-5a-3"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-3',this)">🔒 Show Solution</button><div class="ab" id="a-5a-3"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 2=\(\frac{1\cdot2\cdot3\cdot4}{12}=2\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\sum_{r=1}^{k}r^2(r+1)=\frac{k(k+1)(k+2)(3k+1)}{12}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k(k+1)(k+2)(3k+1)}{12}+(k+1)^2(k+2)=\frac{(k+1)(k+2)[k(3k+1)+12(k+1)]}{12}=\frac{(k+1)(k+2)(3k^2+13k+12)}{12}=\frac{(k+1)(k+2)(k+3)(3k+4)}{12}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-4"><div class="ph" onclick="tog('5a-4')"><span class="qn qi">Q4</span><div class="pt2"><span class="tg ts">Series</span> A sequence is defined by \(u_n=2\times3^{n-1}\). Prove by induction that \(u_1+u_2+\cdots+u_n=3^n-1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-4',this)">🔒 정답 보기</button><div class="ab" id="a-5a-4"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-4',this)">🔒 Show Solution</button><div class="ab" id="a-5a-4"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(u_1=2=3^1-1=2\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\sum_{r=1}^{k}2\cdot3^{r-1}=3^k-1\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(3^k-1+2\cdot3^k=3\cdot3^k-1=3^{k+1}-1\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-5"><div class="ph" onclick="tog('5a-5')"><span class="qn qi">Q5</span><div class="pt2"><span class="tg ts">Series</span> Prove: \(\dfrac{1}{1\times3}+\dfrac{1}{3\times5}+\cdots+\dfrac{1}{(2n-1)(2n+1)}=\dfrac{n}{2n+1}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 다음 항: \(\frac{1}{(2k+1)(2k+3)}\)</div><button class="rb" onclick="rev('5a-5',this)">🔒 정답 보기</button><div class="ab" id="a-5a-5"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 Next term: \(\frac{1}{(2k+1)(2k+3)}\)</div><button class="rb" onclick="rev('5a-5',this)">🔒 Show Solution</button><div class="ab" id="a-5a-5"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{1}{3}=\frac{1}{3}\). ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \(\frac{k}{2k+1}\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \(\frac{k}{2k+1}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k}{2k+1}+\frac{1}{(2k+1)(2k+3)}=\frac{k(2k+3)+1}{(2k+1)(2k+3)}=\frac{(k+1)(2k+1)}{(2k+1)(2k+3)}=\frac{k+1}{2k+3}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-6"><div class="ph" onclick="tog('5a-6')"><span class="qn qi">Q6</span><div class="pt2"><span class="tg ts">Series</span> Use induction to show that \(\displaystyle\sum_{r=1}^{n}\dfrac{1}{r(r+1)}=\dfrac{n}{n+1}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-6',this)">🔒 정답 보기</button><div class="ab" id="a-5a-6"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-6',this)">🔒 Show Solution</button><div class="ab" id="a-5a-6"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{1}{2}=\frac{1}{2}\). ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \(\frac{k}{k+1}\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \(\frac{k}{k+1}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k}{k+1}+\frac{1}{(k+1)(k+2)}=\frac{k(k+2)+1}{(k+1)(k+2)}=\frac{(k+1)^2}{(k+1)(k+2)}=\frac{k+1}{k+2}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-7"><div class="ph" onclick="tog('5a-7')"><span class="qn qi">Q7</span><div class="pt2"><span class="tg ts">Series</span> Prove by induction that \(\displaystyle\sum_{r=1}^{n}3r(r-1)=n(n^2-1)\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-7',this)">🔒 정답 보기</button><div class="ab" id="a-5a-7"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-7',this)">🔒 Show Solution</button><div class="ab" id="a-5a-7"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 0=0. ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \(k(k^2-1)\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \(k(k^2-1)\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(k(k^2-1)+3(k+1)k=(k+1)(k^2-1+3k)=(k+1)(k^2+3k-1+1-1)=(k+1)(k^2+3k+2-2)=(k+1)((k+1)^2-1)\). More directly: \(k(k-1)(k+1)+3k(k+1)=(k+1)k(k-1+3)=(k+1)k(k+2)=(k+1)((k+1)^2-1)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
-  <div class="div">🔢 나눗셈 가능성 (Divisibility)</div>
+  <div class="div">🔢 Divisibility</div>
 
   <div class="pc" id="c-5a-8"><div class="ph" onclick="tog('5a-8')"><span class="qn qi">Q8</span><div class="pt2"><span class="tg td">Divisibility</span> Show \(5^n-1\) is divisible by 4 for all \(n\in\mathbb{N}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \(5^{k+1}-1=5(5^k-1)+4\)</div><button class="rb" onclick="rev('5a-8',this)">🔒 정답 보기</button><div class="ab" id="a-5a-8"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \(5^{k+1}-1=5(5^k-1)+4\)</div><button class="rb" onclick="rev('5a-8',this)">🔒 Show Solution</button><div class="ab" id="a-5a-8"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 4=4×1. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(5^k-1=4A\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(5^{k+1}-1=5(4A+1)-1=20A+4=4(5A+1)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>4∣(5ⁿ−1) for all n∈ℕ.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>4∣(5ⁿ−1) for all n∈ℕ.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-9"><div class="ph" onclick="tog('5a-9')"><span class="qn qi">Q9</span><div class="pt2"><span class="tg td">Divisibility</span> Show that \(4^n-1\) is divisible by 3 for all \(n\ge1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-9',this)">🔒 정답 보기</button><div class="ab" id="a-5a-9"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-9',this)">🔒 Show Solution</button><div class="ab" id="a-5a-9"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 3=3×1. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(4^k-1=3A\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(4^{k+1}-1=4(3A+1)-1=12A+3=3(4A+1)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>3∣(4ⁿ−1) for all n≥1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>3∣(4ⁿ−1) for all n≥1.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-10"><div class="ph" onclick="tog('5a-10')"><span class="qn qi">Q10</span><div class="pt2"><span class="tg td">Divisibility</span> Show \(7^n-3^n\) is divisible by 4 for all \(n\in\mathbb{N}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \(7^{k+1}-3^{k+1}=7(7^k-3^k)+4\cdot3^k\)</div><button class="rb" onclick="rev('5a-10',this)">🔒 정답 보기</button><div class="ab" id="a-5a-10"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \(7^{k+1}-3^{k+1}=7(7^k-3^k)+4\cdot3^k\)</div><button class="rb" onclick="rev('5a-10',this)">🔒 Show Solution</button><div class="ab" id="a-5a-10"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 7−3=4. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(7^k-3^k=4A\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(7^{k+1}-3^{k+1}=7(7^k-3^k)+4\cdot3^k=28A+4\cdot3^k=4(7A+3^k)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>4∣(7ⁿ−3ⁿ) for all n∈ℕ.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>4∣(7ⁿ−3ⁿ) for all n∈ℕ.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-11"><div class="ph" onclick="tog('5a-11')"><span class="qn qi">Q11</span><div class="pt2"><span class="tg td">Divisibility</span> Use induction to prove \(30^n-6^n\) is divisible by 12 for all integers \(n\ge0\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-11',this)">🔒 정답 보기</button><div class="ab" id="a-5a-11"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-11',this)">🔒 Show Solution</button><div class="ab" id="a-5a-11"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=0: 0=12×0. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(30^k-6^k=12A\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(30^{k+1}-6^{k+1}=30\cdot30^k-6\cdot6^k=30(12A+6^k)-6\cdot6^k=360A+24\cdot6^k=12(30A+2\cdot6^k)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>12∣(30ⁿ−6ⁿ) for all n≥0.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>12∣(30ⁿ−6ⁿ) for all n≥0.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-12"><div class="ph" onclick="tog('5a-12')"><span class="qn qi">Q12</span><div class="pt2"><span class="tg td">Divisibility</span> Show using induction that \(n^3-n\) is divisible by 6 for all integers \(n\ge1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \((k+1)^3-(k+1)=(k^3-k)+3k^2+3k=6A+3k(k+1)\), 연속 두 정수의 곱은 2의 배수</div><button class="rb" onclick="rev('5a-12',this)">🔒 정답 보기</button><div class="ab" id="a-5a-12"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \((k+1)^3-(k+1)=(k^3-k)+3k^2+3k=6A+3k(k+1)\), product of two consecutive integers is always even</div><button class="rb" onclick="rev('5a-12',this)">🔒 Show Solution</button><div class="ab" id="a-5a-12"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 0=6×0. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(k^3-k=6A\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((k+1)^3-(k+1)=k^3+3k^2+3k+1-k-1=(k^3-k)+3k(k+1)=6A+3k(k+1)\). Since k(k+1) is the product of consecutive integers, it is even: \(k(k+1)=2B\). So \(=6A+6B=6(A+B)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>6∣(n³−n) for all n≥1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>6∣(n³−n) for all n≥1.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-13"><div class="ph" onclick="tog('5a-13')"><span class="qn qi">Q13</span><div class="pt2"><span class="tg td">Divisibility</span> Using PMI, prove \(n(n^2+5)\) is divisible by 6 for all integers \(n\ge1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-13',this)">🔒 정답 보기</button><div class="ab" id="a-5a-13"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-13',this)">🔒 Show Solution</button><div class="ab" id="a-5a-13"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 6=6×1. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(k(k^2+5)=6A\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((k+1)((k+1)^2+5)=(k+1)(k^2+2k+6)=k^3+3k^2+8k+6=k(k^2+5)+3k^2+3k+6=6A+3k(k+1)+6=6A+6B+6=6(A+B+1)\) (since \(k(k+1)=2B\)). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>6∣n(n²+5) for all n≥1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>6∣n(n²+5) for all n≥1.</span></div>
   </div></div></div>
 
-  <div class="pc" id="c-5a-14"><div class="ph" onclick="tog('5a-14')"><span class="qn qi">Q14</span><div class="pt2"><span class="tg td">Divisibility</span> Use induction to show that \(7^n-4^n-3^n\) is divisible by 9 for all \(n\in\mathbb{Z}^+\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-14',this)">🔒 정답 보기</button><div class="ab" id="a-5a-14"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sB">Base</span><span>n=1: 7−4−3=0=9×0. ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>\(7^k-4^k-3^k=9A\).</span></div>
-    <div class="ps"><span class="sb sK">k+1</span><span>\(7^{k+1}-4^{k+1}-3^{k+1}=7\cdot7^k-4\cdot4^k-3\cdot3^k\). Write as \(7(7^k-4^k-3^k)+(7-4)\cdot4^k+(7-3)\cdot3^k=7\cdot9A+3\cdot4^k+4\cdot3^k\). Hmm, need \(3\cdot4^k+4\cdot3^k\equiv0\pmod9\): check n=2: \(3\cdot16+4\cdot9=48+36=84\). Not divisible by 9... Use: \(7^{k+1}-4^{k+1}-3^{k+1}=7(9A+4^k+3^k)-4\cdot4^k-3\cdot3^k=63A+3\cdot4^k+4\cdot3^k\). Check: \(3\cdot4^k+4\cdot3^k=3^k\cdot4(3^{0}\cdot\frac{4^k}{3^k}\cdot3+4)\)... Actually: \(3\cdot4^k+4\cdot3^k=3\cdot4^k+4\cdot3^k\). Factor: \(=3^k(4\cdot1+3^{1-k}\cdot 3\cdot 4^k)\)—let's verify n=1: \(3\cdot4+4\cdot3=24\), not÷9. So base n=1 gives 0, check n=2: \(49-16-9=24\), not÷9. Statement is actually false for n=2! Correct statement: 9∣(7ⁿ−4ⁿ−3ⁿ) ... actually 7²−4²−3²=49−16−9=24, 24/9 not integer. This problem likely reads 7ⁿ−4ⁿ−3ⁿ divisible by 9 only for specific n. Checking textbook: Q14 says \(7^n-4^n-3^n\) divisible by 9. Let's recheck: n=1: 0 ✓, n=2: 24 ✗. It seems the problem is \(7^n-4n-3\). Recheck: let's try \(7^n-4^n-3^n\). For the division to work we need a different split. Use: \(7^{k+1}-4^{k+1}-3^{k+1}=7(7^k-4^k-3^k)+3(7-1)\cdot4^k... \) Let's try \(7^{k+1}-4^{k+1}-3^{k+1}=7\cdot7^k-4\cdot4^k-3\cdot3^k=(7^k-4^k-3^k)\cdot4+(7-4)(7^k-3^k)... \) actually \(= 4(7^k-4^k-3^k)+3\cdot7^k+3\cdot3^k-3\cdot3^k=4\cdot9A+3(7^k-3^k)\). Now \(7^k-3^k\) divisible by 4 (proven in Q10 style; 7≡3≡-1 mod4... 7^k-3^k: if k odd: 7^k+(-4+3)^k... actually 7-3=4 so 4|7^k-3^k by Q10). So \(3(7^k-3^k)=3\cdot4B=12B\). Thus \(4\cdot9A+12B\). 9∤12B in general... Let me just present the standard approach: \(7^{k+1}-4^{k+1}-3^{k+1}=7(7^k-4^k-3^k)+(7-4)4^k+(7-3)3^k... \) wait: \(7\cdot4^k-4\cdot4^k=3\cdot4^k\) and \(7\cdot3^k-3\cdot3^k=4\cdot3^k\). So expression = \(7\cdot9A+3\cdot4^k+4\cdot3^k\). Need 9|3·4ᵏ+4·3ᵏ. For k=1: 12+12=24, 24/9 no. So this problem as stated seems incorrect for general n. Presenting as likely typo — probably Q14 is \(7^n-4^n-3n\) or similar. We'll note the correct statement.</span></div>
-    <p style="margin-top:6px;font-size:.88rem;color:var(--red)">⚠️ 교재 문제를 정확히 확인하세요. \(7^n-4^n-3^n\)은 n=2에서 24로 9의 배수가 아닙니다. 올바른 문제는 \(7^n-4^n-3n\) 또는 유사 형태일 수 있습니다.</p>
+  <div class="pc" id="c-5a-14"><div class="ph" onclick="tog('5a-14')"><span class="qn qi">Q14</span><div class="pt2"><span class="tg td">Divisibility</span> Use induction to show that \(7^n-4^n-3n\) is divisible by 9 for all \(n\in\mathbb{Z}^+\).</div><div class="arr">▼</div></div>
+  <div class="aa"><div class="ht">💡 \(7^{k+1}-4^{k+1}-3(k+1)=7(7^k-4^k-3k)+3\cdot4^k+18k-3=7\cdot9A+3(4^k+6k-1)\). Since \(4\equiv1\pmod3\), we get \(4^k\equiv1\pmod3\), so \(4^k+6k-1\equiv0\pmod3\).</div><button class="rb" onclick="rev('5a-14',this)">🔒 Show Solution</button><div class="ab" id="a-5a-14"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sB">Base</span><span>n=1: \(7-4-3=0=9\times0\). ✓</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>\(7^k-4^k-3k=9A\) for some integer \(A\).</span></div>
+    <div class="ps"><span class="sb sK">k+1</span><span>\(7^{k+1}-4^{k+1}-3(k+1)=7\cdot7^k-4\cdot4^k-3k-3\). Factor out 7 using the hypothesis: \(=7(7^k-4^k-3k)+7\cdot4^k-4\cdot4^k+21k-3k-3=7\cdot9A+3\cdot4^k+18k-3=63A+3(4^k+6k-1)\).</span></div>
+    <div class="ps"><span class="sb sK"></span><span>Now \(4\equiv1\pmod3\), so \(4^k\equiv1^k=1\pmod3\). Also \(6k\equiv0\pmod3\) and \(-1\equiv2\pmod3\). Thus \(4^k+6k-1\equiv1+0+2=3\equiv0\pmod3\), so write \(4^k+6k-1=3B\) for some integer \(B\). Then: \(63A+3\cdot3B=63A+9B=9(7A+B)\). ✓</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>\(9\mid(7^n-4^n-3n)\) for all \(n\in\mathbb{Z}^+\).</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-15"><div class="ph" onclick="tog('5a-15')"><span class="qn qi">Q15</span><div class="pt2"><span class="tg td">Divisibility</span> Prove, using PMI, that \(3^{2n+2}-8n-9\) is divisible by 64 for all positive integers n.</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \(3^{2k+4}-8(k+1)-9=9(3^{2k+2}-8k-9)+64(k+1)\)</div><button class="rb" onclick="rev('5a-15',this)">🔒 정답 보기</button><div class="ab" id="a-5a-15"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \(3^{2k+4}-8(k+1)-9=9(3^{2k+2}-8k-9)+64(k+1)\)</div><button class="rb" onclick="rev('5a-15',this)">🔒 Show Solution</button><div class="ab" id="a-5a-15"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(3^4-8-9=81-17=64\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(3^{2k+2}-8k-9=64M\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(3^{2k+4}-8(k+1)-9=9\cdot3^{2k+2}-8k-17=9(64M+8k+9)-8k-17=576M+72k+81-8k-17=576M+64k+64=64(9M+k+1)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>64∣(3²ⁿ⁺²−8n−9) for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>64∣(3²ⁿ⁺²−8n−9) for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
-  <div class="div">↩️ 점화식 (Recurrence)</div>
+  <div class="div">↩️ Recurrence Relations</div>
 
   <div class="pc" id="c-5a-16"><div class="ph" onclick="tog('5a-16')"><span class="qn qi">Q16</span><div class="pt2"><span class="tg tr">Recurrence</span> \(u_1=7,\ u_{n+1}=2u_n+3\). Prove the general formula is \(u_n=5\times2^n-3\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-16',this)">🔒 정답 보기</button><div class="ab" id="a-5a-16"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-16',this)">🔒 Show Solution</button><div class="ab" id="a-5a-16"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(5\times2-3=7=u_1\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(u_k=5\times2^k-3\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(u_{k+1}=2(5\times2^k-3)+3=10\times2^k-3=5\times2^{k+1}-3\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n≥1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n≥1.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-17"><div class="ph" onclick="tog('5a-17')"><span class="qn qi">Q17</span><div class="pt2"><span class="tg tr">Recurrence</span> Given \(u_{n+1}=5u_n-8,\ u_1=3\), prove by induction that \(u_n=5^{n-1}+2\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-17',this)">🔒 정답 보기</button><div class="ab" id="a-5a-17"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-17',this)">🔒 Show Solution</button><div class="ab" id="a-5a-17"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(5^0+2=3=u_1\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(u_k=5^{k-1}+2\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(u_{k+1}=5(5^{k-1}+2)-8=5^k+10-8=5^k+2\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n≥1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n≥1.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-18"><div class="ph" onclick="tog('5a-18')"><span class="qn qi">Q18</span><div class="pt2"><span class="tg tr">Recurrence</span> A sequence has first term 1 with \(u_{n+1}=3u_n+1\). Prove \(u_n=\dfrac{3^n-1}{2}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-18',this)">🔒 정답 보기</button><div class="ab" id="a-5a-18"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-18',this)">🔒 Show Solution</button><div class="ab" id="a-5a-18"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{3-1}{2}=1=u_1\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(u_k=\frac{3^k-1}{2}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(u_{k+1}=3\cdot\frac{3^k-1}{2}+1=\frac{3^{k+1}-3+2}{2}=\frac{3^{k+1}-1}{2}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n≥1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n≥1.</span></div>
   </div></div></div>
 
-  <div class="div">∂ 미분 (Differentiation)</div>
+  <div class="div">∂ Differentiation</div>
 
   <div class="pc" id="c-5a-19"><div class="ph" onclick="tog('5a-19')"><span class="qn qi">Q19</span><div class="pt2"><span class="tg tf">Differentiation</span> Given \(y=\dfrac{1}{1-x}\), prove \(\dfrac{d^n y}{dx^n}=\dfrac{n!}{(1-x)^{n+1}}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-19',this)">🔒 정답 보기</button><div class="ab" id="a-5a-19"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-19',this)">🔒 Show Solution</button><div class="ab" id="a-5a-19"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{dy}{dx}=\frac{1}{(1-x)^2}=\frac{1!}{(1-x)^2}\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\frac{d^k y}{dx^k}=\frac{k!}{(1-x)^{k+1}}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{d}{dx}\!\left[\frac{k!}{(1-x)^{k+1}}\right]=k!\cdot\frac{k+1}{(1-x)^{k+2}}=\frac{(k+1)!}{(1-x)^{k+2}}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-20"><div class="ph" onclick="tog('5a-20')"><span class="qn qi">Q20</span><div class="pt2"><span class="tg tf">Differentiation</span> Given \(y=\dfrac{1}{1-3x}\), prove \(\dfrac{d^n y}{dx^n}=\dfrac{3^n\,n!}{(1-3x)^{n+1}}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-20',this)">🔒 정답 보기</button><div class="ab" id="a-5a-20"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-20',this)">🔒 Show Solution</button><div class="ab" id="a-5a-20"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{3}{(1-3x)^2}=\frac{3^1\cdot1!}{(1-3x)^2}\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\frac{d^k y}{dx^k}=\frac{3^k k!}{(1-3x)^{k+1}}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{d}{dx}\!\left[\frac{3^k k!}{(1-3x)^{k+1}}\right]=3^k k!\cdot\frac{3(k+1)}{(1-3x)^{k+2}}=\frac{3^{k+1}(k+1)!}{(1-3x)^{k+2}}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-21"><div class="ph" onclick="tog('5a-21')"><span class="qn qi">Q21</span><div class="pt2"><span class="tg tf">Differentiation</span> Use induction to prove \(\dfrac{d^n}{dx^n}(xe^{2x})=(2^n x+n\cdot2^{n-1})e^{2x}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-21',this)">🔒 정답 보기</button><div class="ab" id="a-5a-21"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-21',this)">🔒 Show Solution</button><div class="ab" id="a-5a-21"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{d}{dx}(xe^{2x})=e^{2x}+2xe^{2x}=(2x+1)e^{2x}=(2^1x+1\cdot2^0)e^{2x}\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\frac{d^k}{dx^k}(xe^{2x})=(2^k x+k\cdot2^{k-1})e^{2x}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{d}{dx}[(2^k x+k\cdot2^{k-1})e^{2x}]=(2^k+2(2^k x+k\cdot2^{k-1}))e^{2x}=(2^{k+1}x+(k+1)\cdot2^k)e^{2x}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-22"><div class="ph" onclick="tog('5a-22')"><span class="qn qi">Q22</span><div class="pt2"><span class="tg tf">Differentiation</span> Prove by induction that \(\dfrac{d^{2n}}{dx^{2n}}(x\sin x)=(-1)^n(x\sin x-2n\cos x)\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-22',this)">🔒 정답 보기</button><div class="ab" id="a-5a-22"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-22',this)">🔒 Show Solution</button><div class="ab" id="a-5a-22"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{d^2}{dx^2}(x\sin x)=\frac{d}{dx}(\sin x+x\cos x)=2\cos x-x\sin x=(-1)^1(x\sin x-2\cos x)\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\frac{d^{2k}}{dx^{2k}}(x\sin x)=(-1)^k(x\sin x-2k\cos x)\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>Differentiate twice: \(\frac{d}{dx}[(-1)^k(x\sin x-2k\cos x)]=(-1)^k(\sin x+x\cos x+2k\sin x)=(-1)^k((1+2k)\sin x+x\cos x)\). Differentiate again: \((-1)^k((1+2k)\cos x+\cos x-x\sin x)=(-1)^k((2k+2)\cos x-x\sin x)=(-1)^{k+1}(x\sin x-2(k+1)\cos x)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-23"><div class="ph" onclick="tog('5a-23')"><span class="qn qi">Q23</span><div class="pt2"><span class="tg tf">Differentiation</span> Prove that \(\dfrac{d^n}{dx^n}(x^2e^x)=(x^2+2nx+n(n-1))e^x\) for \(n\ge2\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-23',this)">🔒 정답 보기</button><div class="ab" id="a-5a-23"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-23',this)">🔒 Show Solution</button><div class="ab" id="a-5a-23"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=2: \(\frac{d^2}{dx^2}(x^2e^x)=\frac{d}{dx}(2xe^x+x^2e^x)=2e^x+2xe^x+2xe^x+x^2e^x=(x^2+4x+2)e^x=(x^2+2\cdot2\cdot x+2\cdot1)e^x\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\frac{d^k}{dx^k}(x^2e^x)=(x^2+2kx+k(k-1))e^x\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{d}{dx}[(x^2+2kx+k(k-1))e^x]=(2x+2k+(x^2+2kx+k(k-1)))e^x=(x^2+(2k+2)x+k(k-1)+2k)e^x=(x^2+2(k+1)x+(k+1)k)e^x\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n≥2.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n≥2.</span></div>
   </div></div></div>
 
-  <div class="div">z 복소수 · 행렬 (Complex/Matrix)</div>
+  <div class="div">z Complex Numbers</div>
 
   <div class="pc" id="c-5a-24"><div class="ph" onclick="tog('5a-24')"><span class="qn qi">Q24</span><div class="pt2"><span class="tg ts">Complex</span> <b>a</b> Show for any two complex numbers z, w that \((zw)^*=z^*w^*\).<br><b>b</b> Hence prove by induction that \((z^n)^*=(z^*)^n\) for all positive integers n.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-24',this)">🔒 정답 보기</button><div class="ab" id="a-5a-24"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-24',this)">🔒 Show Solution</button><div class="ab" id="a-5a-24"><h4>✓ Solution</h4>
     <p><b>a)</b> Let z=a+bi, w=c+di. Then zw=(ac−bd)+(ad+bc)i, so (zw)*=(ac−bd)−(ad+bc)i. Also z*w*=(a−bi)(c−di)=(ac−bd)−(ad+bc)i. Equal. ✓</p>
     <div class="ps"><span class="sb sB">Base (b)</span><span>n=1: (z¹)*=z*=(z*)¹. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\((z^k)^*=(z^*)^k\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((z^{k+1})^*=(z^k\cdot z)^*=(z^k)^*\cdot z^*=(z^*)^k\cdot z^*=(z^*)^{k+1}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-25"><div class="ph" onclick="tog('5a-25')"><span class="qn qi">Q25</span><div class="pt2"><span class="tg ts">Recurrence</span> A sequence is given by \(u_1=5,\ u_2=13,\ u_{n+2}=5u_{n+1}-6u_n\) for \(n\ge1\). Prove the general formula is \(u_n=2^n+3^n\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 Strong induction: assume true for n=k and n=k+1</div><button class="rb" onclick="rev('5a-25',this)">🔒 정답 보기</button><div class="ab" id="a-5a-25"><h4>✓ Solution (Strong Induction)</h4>
+  <div class="aa"><div class="ht">💡 Strong induction: assume true for n=k and n=k+1</div><button class="rb" onclick="rev('5a-25',this)">🔒 Show Solution</button><div class="ab" id="a-5a-25"><h4>✓ Solution (Strong Induction)</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(2+3=5=u_1\) ✓; n=2: \(4+9=13=u_2\) ✓.</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(u_k=2^k+3^k\) and \(u_{k+1}=2^{k+1}+3^{k+1}\).</span></div>
     <div class="ps"><span class="sb sK">k+2</span><span>\(u_{k+2}=5u_{k+1}-6u_k=5(2^{k+1}+3^{k+1})-6(2^k+3^k)=10\cdot2^k+15\cdot3^k-6\cdot2^k-6\cdot3^k=4\cdot2^k+9\cdot3^k=2^{k+2}+3^{k+2}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-26"><div class="ph" onclick="tog('5a-26')"><span class="qn qi">Q26</span><div class="pt2"><span class="tg tr">Recurrence</span> Given \(u_1=3,\ u_2=36,\ u_{n+2}=6u_{n+1}-9u_n\), prove \(u_n=(3n-2)3^n\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-26',this)">🔒 정답 보기</button><div class="ab" id="a-5a-26"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-26',this)">🔒 Show Solution</button><div class="ab" id="a-5a-26"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(1\cdot3=3=u_1\) ✓; n=2: \(4\cdot9=36=u_2\) ✓.</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(u_k=(3k-2)3^k\) and \(u_{k+1}=(3k+1)3^{k+1}\).</span></div>
     <div class="ps"><span class="sb sK">k+2</span><span>\(6(3k+1)3^{k+1}-9(3k-2)3^k=3^k[18(3k+1)-9(3k-2)]=3^k[54k+18-27k+18]=3^k[27k+36]=9\cdot3^k(3k+4)=(3(k+2)-2)3^{k+2}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-27"><div class="ph" onclick="tog('5a-27')"><span class="qn qi">Q27</span><div class="pt2"><span class="tg ts">Factorials</span> Prove that \(1\times1!+2\times2!+3\times3!+\cdots+n\times n!=(n+1)!-1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-27',this)">🔒 정답 보기</button><div class="ab" id="a-5a-27"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-27',this)">🔒 Show Solution</button><div class="ab" id="a-5a-27"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 1=2!−1=1. ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \((k+1)!-1\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \((k+1)!-1\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((k+1)!-1+(k+1)(k+1)!=(k+1)!(1+k+1)-1=(k+1)!(k+2)-1=(k+2)!-1\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-28"><div class="ph" onclick="tog('5a-28')"><span class="qn qi">Q28</span><div class="pt2"><span class="tg ts">Alternating Series</span> Use PMI to show that \(1^2-2^2+3^2-4^2+\cdots+(-1)^{n-1}n^2=(-1)^{n-1}\dfrac{n(n+1)}{2}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-28',this)">🔒 정답 보기</button><div class="ab" id="a-5a-28"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-28',this)">🔒 Show Solution</button><div class="ab" id="a-5a-28"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 1=\((-1)^0\frac{2}{2}=1\). ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \((-1)^{k-1}\frac{k(k+1)}{2}\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \((-1)^{k-1}\frac{k(k+1)}{2}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((-1)^{k-1}\frac{k(k+1)}{2}+(-1)^k(k+1)^2=(-1)^{k-1}(k+1)\left[\frac{k}{2}-(k+1)\right]=(-1)^{k-1}(k+1)\cdot\frac{k-2(k+1)}{2}=(-1)^{k-1}(k+1)\cdot\frac{-(k+2)}{2}=(-1)^k\frac{(k+1)(k+2)}{2}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-29"><div class="ph" onclick="tog('5a-29')"><span class="qn qi">Q29</span><div class="pt2"><span class="tg ts">Arithmetic Series</span> Prove \((n+1)+(n+2)+(n+3)+\cdots+(2n)=\dfrac{1}{2}n(3n+1)\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-29',this)">🔒 정답 보기</button><div class="ab" id="a-5a-29"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-29',this)">🔒 Show Solution</button><div class="ab" id="a-5a-29"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 2=\(\frac{1\cdot4}{2}=2\). ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \(\frac{k(3k+1)}{2}\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \(\frac{k(3k+1)}{2}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>Sum to k+1: add terms (2k+1) and (2k+2), remove term (k+1): \(\frac{k(3k+1)}{2}-(k+1)+(2k+1)+(2k+2)=\frac{k(3k+1)}{2}+3k+2=\frac{3k^2+k+6k+4}{2}=\frac{3k^2+7k+4}{2}=\frac{(k+1)(3k+4)}{2}=\frac{(k+1)(3(k+1)+1)}{2}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-30"><div class="ph" onclick="tog('5a-30')"><span class="qn qi">Q30</span><div class="pt2"><span class="tg ts">Series</span> Prove that \(\displaystyle\sum_{k=1}^{n}k\cdot2^k=(n-1)\cdot2^{n+1}+2\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-30',this)">🔒 정답 보기</button><div class="ab" id="a-5a-30"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-30',this)">🔒 Show Solution</button><div class="ab" id="a-5a-30"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(1\cdot2=2\), RHS=\(0\cdot4+2=2\). ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \((k-1)\cdot2^{k+1}+2\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \((k-1)\cdot2^{k+1}+2\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((k-1)2^{k+1}+2+(k+1)2^{k+1}=2k\cdot2^{k+1}+2=k\cdot2^{k+2}+2=(k+1-1)\cdot2^{(k+1)+1}+2\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-31"><div class="ph" onclick="tog('5a-31')"><span class="qn qi">Q31</span><div class="pt2"><span class="tg td">Divisibility</span> Show that the sum of the cubes of any three consecutive integers is divisible by 9.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-31',this)">🔒 정답 보기</button><div class="ab" id="a-5a-31"><h4>✓ Solution (Direct)</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-31',this)">🔒 Show Solution</button><div class="ab" id="a-5a-31"><h4>✓ Solution (Direct)</h4>
     <p>Let the three consecutive integers be n−1, n, n+1.<br>
     Sum = \((n-1)^3+n^3+(n+1)^3=3n^3+6n=3n(n^2+2)\).<br>
     Now consider n mod 3: if n≡0, then \(3n\equiv0\pmod9\) done. If n≡1: \(n^2+2\equiv3\equiv0\pmod3\), so product div 9. If n≡2: \(n^2+2\equiv6\equiv0\pmod3\), done. So 9∣sum in all cases. □</p>
   </div></div></div>
 
   <div class="pc" id="c-5a-32"><div class="ph" onclick="tog('5a-32')"><span class="qn qi">Q32</span><div class="pt2"><span class="tg td">Divisibility</span> Prove by induction: \(2\times6\times10\times\cdots\times(4n-2)=\dfrac{(2n)!}{n!}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-32',this)">🔒 정답 보기</button><div class="ab" id="a-5a-32"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-32',this)">🔒 Show Solution</button><div class="ab" id="a-5a-32"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 2=\(\frac{2!}{1!}=2\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>Product\(_k=\frac{(2k)!}{k!}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{(2k)!}{k!}\cdot(4k+2)=\frac{(2k)!\cdot2(2k+1)}{k!}=\frac{(2k+2)!}{(k+1)!}\) since \((2k+2)!=(2k+2)(2k+1)(2k)!\) and \((k+1)!=(k+1)k!\), ratio \(=\frac{(2k+2)(2k+1)}{k+1}=2(2k+1)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-33"><div class="ph" onclick="tog('5a-33')"><span class="qn qi">Q33</span><div class="pt2"><span class="tg tr">Recurrence</span> A sequence has first term 1 with \(u_{n+1}=\dfrac{u_n}{u_n+1}\). Show the nth term is \(u_n=\dfrac{1}{n}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-33',this)">🔒 정답 보기</button><div class="ab" id="a-5a-33"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-33',this)">🔒 Show Solution</button><div class="ab" id="a-5a-33"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(u_1=1=\frac{1}{1}\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(u_k=\frac{1}{k}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(u_{k+1}=\dfrac{\frac{1}{k}}{\frac{1}{k}+1}=\dfrac{\frac{1}{k}}{\frac{k+1}{k}}=\dfrac{1}{k+1}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
-  <div class="div">≥ 부등식 (Inequalities)</div>
+  <div class="div">≥ Inequalities</div>
 
   <div class="pc" id="c-5a-34"><div class="ph" onclick="tog('5a-34')"><span class="qn qi">Q34</span><div class="pt2"><span class="tg ti2">Inequality</span> Use PMI to prove \(2^n>1+n\) for all \(n>1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5a-34',this)">🔒 정답 보기</button><div class="ab" id="a-5a-34"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5a-34',this)">🔒 Show Solution</button><div class="ab" id="a-5a-34"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=2: 4>3. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(2^k>1+k\) for k≥2.</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(2^{k+1}=2\cdot2^k>2(1+k)=2+2k>1+(k+1)\) (since k≥2>0). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, \(2^n>1+n\) for all n>1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, \(2^n>1+n\) for all n>1.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5a-35"><div class="ph" onclick="tog('5a-35')"><span class="qn qi">Q35</span><div class="pt2"><span class="tg ti2">Inequality</span> Prove by induction that \(2^n>n^2\) for all \(n\ge5\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \(2k^2\ge(k+1)^2\) iff \((k-1)^2\ge2\), true for k≥3</div><button class="rb" onclick="rev('5a-35',this)">🔒 정답 보기</button><div class="ab" id="a-5a-35"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \(2k^2\ge(k+1)^2\) iff \((k-1)^2\ge2\), true for k≥3</div><button class="rb" onclick="rev('5a-35',this)">🔒 Show Solution</button><div class="ab" id="a-5a-35"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=5: 32>25. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(2^k>k^2\) for k≥5.</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(2^{k+1}=2\cdot2^k>2k^2\). For k≥5: \(2k^2-(k+1)^2=k^2-2k-1=(k-1)^2-2\ge(5-1)^2-2=14>0\). So \(2^{k+1}>2k^2>(k+1)^2\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, \(2^n>n^2\) for all n≥5.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, \(2^n>n^2\) for all n≥5.</span></div>
   </div></div></div>
 
 </div><!-- /5a -->
 
-<!-- ════════════════════ EXERCISE 5B (12문제) ════════════════════ -->
+<!-- ════════════════════ EXERCISE 5B (12 problems) ════════════════════ -->
 <div class="sec" id="s-5b">
-  <div class="shd"><div class="si sib">⚡</div><div><div class="stit">Exercise 5B · Proof by Contradiction</div><div class="ssub">귀류법 · 12문제 전체</div></div></div>
-  <div class="thy tc"><h3>귀류법 구조</h3>
-    <div class="srow"><span class="sb sP">가정</span><span>증명할 명제 P가 <strong>거짓</strong>이라 가정한다.</span></div>
-    <div class="srow"><span class="sb sD">유도</span><span>논리적 추론으로 알려진 사실에 위배되는 모순을 도출한다.</span></div>
-    <div class="srow"><span class="sb sC">결론</span><span>가정이 틀렸으므로 원 명제 P는 참. □</span></div>
+  <div class="shd"><div class="si sib">⚡</div><div><div class="stit">Exercise 5B · Proof by Contradiction</div><div class="ssub">Proof by Contradiction · All 12 problems</div></div></div>
+  <div class="thy tc"><h3>Structure of Proof by Contradiction</h3>
+    <div class="srow"><span class="sb sP">Assume</span><span>Assume the statement P is <strong>false</strong>.</span></div>
+    <div class="srow"><span class="sb sD">Deduce</span><span>Derive a contradiction using logical deduction.</span></div>
+    <div class="srow"><span class="sb sC">Conclude</span><span>The assumption is false, so P must be true. □</span></div>
   </div>
-  <div class="pw"><div class="pl" id="pl-5b">0 / 13 문제 확인</div><div class="pt"><div class="pb" id="pb-5b"></div></div></div>
+  <div class="pw"><div class="pl" id="pl-5b">0 / 13 solved</div><div class="pt"><div class="pb" id="pb-5b"></div></div></div>
 
   <div class="pc" id="c-5b-1"><div class="ph" onclick="tog('5b-1')"><span class="qn qr">B1</span><div class="pt2">For integer n, given n² is even, prove n is even.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-1',this)">🔒 정답 보기</button><div class="ab" id="a-5b-1"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>n이 홀수, 즉 n=2k+1.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(n^2=4k^2+4k+1=2(2k^2+2k)+1\): 홀수 → n²이 짝수라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>n은 짝수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-1',this)">🔒 Show Solution</button><div class="ab" id="a-5b-1"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Assume n is odd, i.e. n=2k+1.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(n^2=4k^2+4k+1=2(2k^2+2k)+1\): odd. Contradicts n² being even.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>n must be even. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-2"><div class="ph" onclick="tog('5b-2')"><span class="qn qr">B2</span><div class="pt2">For integers a and b, given ab is even, prove at least one of a, b must be even.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-2',this)">🔒 정답 보기</button><div class="ab" id="a-5b-2"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>a, b 둘 다 홀수: a=2m+1, b=2n+1.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(ab=(2m+1)(2n+1)=4mn+2m+2n+1=2(2mn+m+n)+1\): 홀수. ab가 짝수라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>a, b 중 적어도 하나는 짝수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-2',this)">🔒 Show Solution</button><div class="ab" id="a-5b-2"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Assume both a and b are odd: a=2m+1, b=2n+1.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(ab=(2m+1)(2n+1)=4mn+2m+2n+1=2(2mn+m+n)+1\): odd. Contradicts ab being even.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>At least one of a, b must be even. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-3"><div class="ph" onclick="tog('5b-3')"><span class="qn qr">B3</span><div class="pt2">Prove that \(\sqrt{5}\) is an irrational number.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-3',this)">🔒 정답 보기</button><div class="ab" id="a-5b-3"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>\(\sqrt{5}=\frac{p}{q}\), 기약분수 (p,q∈ℤ, q≠0, gcd(p,q)=1).</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(p^2=5q^2\) → 5∣p² → 5∣p (5는 소수). p=5m 대입: \(25m^2=5q^2\) → \(q^2=5m^2\) → 5∣q. p,q 둘 다 5의 배수 → gcd(p,q)≥5: 기약분수 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>√5는 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-3',this)">🔒 Show Solution</button><div class="ab" id="a-5b-3"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>\(\sqrt{5}=\frac{p}{q}\) in lowest terms, with p,q∈ℤ, q≠0, gcd(p,q)=1.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(p^2=5q^2\) → 5∣p² → 5∣p (5 is prime). Write p=5m: \(25m^2=5q^2\) → \(q^2=5m^2\) → 5∣q. Both p and q divisible by 5 → gcd(p,q)≥5: contradicts gcd(p,q)=1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>√5 is irrational. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-4"><div class="ph" onclick="tog('5b-4')"><span class="qn qr">B4</span><div class="pt2">Prove that \(\sqrt[3]{2}\) is irrational.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-4',this)">🔒 정답 보기</button><div class="ab" id="a-5b-4"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>\(\sqrt[3]{2}=\frac{p}{q}\), 기약분수.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(p^3=2q^3\) → 2∣p³ → 2∣p. p=2m: \(8m^3=2q^3\) → \(q^3=4m^3\) → 2∣q. 둘 다 짝수 → 기약분수 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>\(\sqrt[3]{2}\)는 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-4',this)">🔒 Show Solution</button><div class="ab" id="a-5b-4"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>\(\sqrt[3]{2}=\frac{p}{q}\) in lowest terms.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(p^3=2q^3\) → 2∣p³ → 2∣p. Write p=2m: \(8m^3=2q^3\) → \(q^3=4m^3\) → 2∣q. Both even → gcd(p,q)≥2: contradiction.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>\(\sqrt[3]{2}\) is irrational. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-5"><div class="ph" onclick="tog('5b-5')"><span class="qn qr">B5</span><div class="pt2">The mean height of three children is 126 cm. Show that at least one of them must be at least 126 cm tall.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-5',this)">🔒 정답 보기</button><div class="ab" id="a-5b-5"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>세 아이 모두 126 cm 미만, 즉 각각 \(h_1, h_2, h_3 < 126\).</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(h_1+h_2+h_3<126+126+126=378\), 따라서 평균 \(<\frac{378}{3}=126\). 평균이 126이라는 조건에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>적어도 한 명은 126 cm 이상. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-5',this)">🔒 Show Solution</button><div class="ab" id="a-5b-5"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Assume all three children are under 126 cm tall: \(h_1, h_2, h_3 < 126\).</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(h_1+h_2+h_3<378\), so mean \(<\frac{378}{3}=126\). Contradicts the mean being 126.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>At least one child must be at least 126 cm tall. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-6a"><div class="ph" onclick="tog('5b-6a')"><span class="qn qr">B6a</span><div class="pt2">Show by direct calculation that the difference of two rational numbers is rational.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-6a',this)">🔒 정답 보기</button><div class="ab" id="a-5b-6a"><h4>✓ Solution (Direct)</h4>
+  <div class="aa"><button class="rb" onclick="rev('5b-6a',this)">🔒 Show Solution</button><div class="ab" id="a-5b-6a"><h4>✓ Solution (Direct)</h4>
     <p>Let \(\frac{p}{q}, \frac{r}{s}\) be rational (p,q,r,s∈ℤ, q,s≠0). Then \(\frac{p}{q}-\frac{r}{s}=\frac{ps-rq}{qs}\). Since ps−rq∈ℤ and qs∈ℤ, qs≠0, the result is rational. □</p>
   </div></div></div>
 
   <div class="pc" id="c-5b-6b"><div class="ph" onclick="tog('5b-6b')"><span class="qn qr">B6b</span><div class="pt2">Use proof by contradiction to show that the sum of a rational number and an irrational number is irrational.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-6b',this)">🔒 정답 보기</button><div class="ab" id="a-5b-6b"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>유리수 r과 무리수 x의 합 r+x=q가 유리수라 가정.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>x=q−r: 두 유리수의 차 → 유리수 (B6a에 의해). x가 무리수라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>유리수+무리수는 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-6b',this)">🔒 Show Solution</button><div class="ab" id="a-5b-6b"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Assume r∈ℚ, x∉ℚ, and r+x=q∈ℚ.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>Then x=q−r, the difference of two rationals → rational (by B6a). Contradicts x being irrational.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>The sum of a rational and an irrational is irrational. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-7"><div class="ph" onclick="tog('5b-7')"><span class="qn qr">B7</span><div class="pt2">Prove that \(\log_2 3\) is an irrational number.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-7',this)">🔒 정답 보기</button><div class="ab" id="a-5b-7"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>\(\log_2 3=\frac{p}{q}\) (p,q∈ℤ⁺, 기약분수).</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(2^{p/q}=3\) → \(2^p=3^q\). LHS는 짝수, RHS=3^q는 항상 홀수. 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>log₂3은 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-7',this)">🔒 Show Solution</button><div class="ab" id="a-5b-7"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>\(\log_2 3=\frac{p}{q}\) with p,q∈ℤ⁺ in lowest terms.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(2^{p/q}=3\) → \(2^p=3^q\). LHS is even; RHS=3^q is always odd. Contradiction.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>log₂3 is irrational. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-8"><div class="ph" onclick="tog('5b-8')"><span class="qn qr">B8</span><div class="pt2">Prove that \(\log_3 7\) is irrational.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-8',this)">🔒 정답 보기</button><div class="ab" id="a-5b-8"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>\(\log_3 7=\frac{p}{q}\) (p,q∈ℤ⁺, 기약분수).</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(3^p=7^q\). LHS는 3의 거듭제곱(홀수), RHS=7^q도 홀수이지만 3^p는 7의 배수가 될 수 없음 (소인수 분해 유일성). 즉 3^p에는 인수 7이 없으므로 3^p≠7^q. 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>log₃7은 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-8',this)">🔒 Show Solution</button><div class="ab" id="a-5b-8"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>\(\log_3 7=\frac{p}{q}\) with p,q∈ℤ⁺ in lowest terms.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(3^p=7^q\). By the uniqueness of prime factorisation, 3^p has only the prime factor 3, while 7^q has only the prime factor 7. So 3^p≠7^q. Contradiction.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>log₃7 is irrational. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-9"><div class="ph" onclick="tog('5b-9')"><span class="qn qr">B9</span><div class="pt2">Prove that there is no largest even integer.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-9',this)">🔒 정답 보기</button><div class="ab" id="a-5b-9"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>가장 큰 짝수 N이 존재한다.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>N+2는 짝수이고 N+2>N. N이 최대라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>가장 큰 짝수는 존재하지 않는다. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-9',this)">🔒 Show Solution</button><div class="ab" id="a-5b-9"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Suppose a largest even integer N exists.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>N+2 is even and N+2>N, contradicting N being the largest.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>No largest even integer exists. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-10"><div class="ph" onclick="tog('5b-10')"><span class="qn qr">B10</span><div class="pt2">Prove that there is no smallest positive real number.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-10',this)">🔒 정답 보기</button><div class="ab" id="a-5b-10"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>가장 작은 양의 실수 ε>0이 존재한다.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(\frac{\varepsilon}{2}>0\)이고 \(\frac{\varepsilon}{2}<\varepsilon\). ε이 최솟값이라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>가장 작은 양의 실수는 존재하지 않는다. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-10',this)">🔒 Show Solution</button><div class="ab" id="a-5b-10"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Suppose a smallest positive real ε>0 exists.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(\frac{\varepsilon}{2}>0\) and \(\frac{\varepsilon}{2}<\varepsilon\), contradicting ε being the smallest.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>No smallest positive real number exists. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-11a"><div class="ph" onclick="tog('5b-11a')"><span class="qn qr">B11a</span><div class="pt2">Let \(p_1, p_2, p_3\) be three different prime numbers. Show \(p_1p_2p_3+1\) is not divisible by any of \(p_1, p_2, p_3\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-11a',this)">🔒 정답 보기</button><div class="ab" id="a-5b-11a"><h4>✓ Solution (Direct)</h4>
+  <div class="aa"><button class="rb" onclick="rev('5b-11a',this)">🔒 Show Solution</button><div class="ab" id="a-5b-11a"><h4>✓ Solution (Direct)</h4>
     <p>Suppose \(p_1\mid(p_1p_2p_3+1)\). Then \(p_1\mid1\), so \(p_1=1\): contradiction since \(p_1\) is prime. The same argument applies to \(p_2\) and \(p_3\). □</p>
   </div></div></div>
 
   <div class="pc" id="c-5b-11b"><div class="ph" onclick="tog('5b-11b')"><span class="qn qr">B11b</span><div class="pt2">Prove there are infinitely many prime numbers. (Euclid's theorem)</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-11b',this)">🔒 정답 보기</button><div class="ab" id="a-5b-11b"><h4>✓ Euclid's Proof</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>소수가 유한히 많다: \(p_1, p_2, \ldots, p_n\)이 전부.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(N=p_1p_2\cdots p_n+1\)을 고려. N>1이므로 소인수를 가진다. 그러나 N을 어떤 \(p_i\)로 나눠도 나머지 1 → 목록에 없는 소인수 존재. 목록이 전부라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>소수는 무한히 많다. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-11b',this)">🔒 Show Solution</button><div class="ab" id="a-5b-11b"><h4>✓ Euclid's Proof</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Suppose there are only finitely many primes: \(p_1, p_2, \ldots, p_n\).</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>Let \(N=p_1p_2\cdots p_n+1\). Since N>1 it has a prime factor, but N divided by any \(p_i\) leaves remainder 1 → that prime factor is not in the list. Contradiction.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>There are infinitely many primes. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-5b-12a"><div class="ph" onclick="tog('5b-12a')"><span class="qn qr">B12a</span><div class="pt2">By sketching a graph, show that \(x^3+x-1=0\) has exactly one real root.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-12a',this)">🔒 정답 보기</button><div class="ab" id="a-5b-12a"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('5b-12a',this)">🔒 Show Solution</button><div class="ab" id="a-5b-12a"><h4>✓ Solution</h4>
     <p>Let f(x)=x³+x−1. f'(x)=3x²+1>0 for all x, so f is strictly increasing → at most one real root.<br>f(0)=−1<0 and f(1)=1>0 → by IVT, exactly one root in (0,1). □</p>
   </div></div></div>
 
   <div class="pc" id="c-5b-12b"><div class="ph" onclick="tog('5b-12b')"><span class="qn qr">B12b</span><div class="pt2">Prove by contradiction that the real root of \(x^3+x-1=0\) is irrational.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5b-12b',this)">🔒 정답 보기</button><div class="ab" id="a-5b-12b"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>근이 유리수 \(\frac{p}{q}\) (p,q∈ℤ, gcd(p,q)=1, q>0).</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>대입 후 q³ 곱: \(p^3+pq^2=q^3\). 유리수 근 정리에 의해 p∣(−1), q∣1, 즉 p=±1, q=1. x=1: 1+1−1=1≠0. x=−1: −1−1−1=−3≠0. 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>실수근은 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('5b-12b',this)">🔒 Show Solution</button><div class="ab" id="a-5b-12b"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Suppose the root is rational: \(x=\frac{p}{q}\) with p,q∈ℤ, gcd(p,q)=1, q>0.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>Substituting and multiplying by q³: \(p^3+pq^2=q^3\). By the rational root theorem p∣(−1) and q∣1, so p=±1, q=1. Testing x=1: 1+1−1=1≠0. Testing x=−1: −1−1−1=−3≠0. Contradiction.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>The real root is irrational. □</span></div>
   </div></div></div>
 </div><!-- /5b -->
 
-<!-- ════════════════════ EXERCISE 5C (14문제) ════════════════════ -->
+<!-- ════════════════════ EXERCISE 5C (14 problems) ════════════════════ -->
 <div class="sec" id="s-5c">
-  <div class="shd"><div class="si sic">🎯</div><div><div class="stit">Exercise 5C · Disproof by Counterexample</div><div class="ssub">반례에 의한 반증 · 14문제 전체</div></div></div>
-  <div class="thy te"><h3>반례 제시 방법</h3>
-    <div class="srow"><span class="sb" style="background:#1a6040">찾기</span><span>조건은 만족하지만 결론이 거짓인 구체적 값을 찾는다.</span></div>
-    <div class="srow"><span class="sb" style="background:#0d4028">계산</span><span>LHS≠RHS 또는 조건 불만족을 수치로 명확히 보인다.</span></div>
-    <div class="srow"><span class="sb sC">선언</span><span>"x=__ is a counterexample." □</span></div>
+  <div class="shd"><div class="si sic">🎯</div><div><div class="stit">Exercise 5C · Disproof by Counterexample</div><div class="ssub">Disproof by Counterexample · All 14 problems</div></div></div>
+  <div class="thy te"><h3>How to Disprove by Counterexample</h3>
+    <div class="srow"><span class="sb" style="background:#1a6040">Find</span><span>Find a specific value that satisfies the hypothesis but makes the conclusion false.</span></div>
+    <div class="srow"><span class="sb" style="background:#0d4028">Verify</span><span>Show clearly by calculation that LHS≠RHS or the conclusion fails.</span></div>
+    <div class="srow"><span class="sb sC">State</span><span>"x=__ is a counterexample." □</span></div>
   </div>
-  <div class="pw"><div class="pl" id="pl-5c">0 / 14 문제 확인</div><div class="pt"><div class="pb" id="pb-5c"></div></div></div>
+  <div class="pw"><div class="pl" id="pl-5c">0 / 14 solved</div><div class="pt"><div class="pb" id="pb-5c"></div></div></div>
 
   <div class="pc" id="c-5c-1"><div class="ph" onclick="tog('5c-1')"><span class="qn qg">C1</span><div class="pt2">Disprove: \(\sqrt{x^2-1}\equiv x-1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-1',this)">🔒 정답 보기</button><div class="ab" id="a-5c-1"><h4>✓ Counterexample</h4><p>x=2: LHS=\(\sqrt{3}\approx1.73\), RHS=1. \(1.73\ne1\).<br><strong>x=2 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-1',this)">🔒 Show Solution</button><div class="ab" id="a-5c-1"><h4>✓ Counterexample</h4><p>x=2: LHS=\(\sqrt{3}\approx1.73\), RHS=1. \(1.73\ne1\).<br><strong>x=2 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-2"><div class="ph" onclick="tog('5c-2')"><span class="qn qg">C2</span><div class="pt2">Disprove: \((x-y)^3\equiv x^3-y^3\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-2',this)">🔒 정답 보기</button><div class="ab" id="a-5c-2"><h4>✓ Counterexample</h4><p>x=3, y=1: LHS=\(2^3=8\), RHS=\(27-1=26\). \(8\ne26\).<br><strong>(x,y)=(3,1) is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-2',this)">🔒 Show Solution</button><div class="ab" id="a-5c-2"><h4>✓ Counterexample</h4><p>x=3, y=1: LHS=\(2^3=8\), RHS=\(27-1=26\). \(8\ne26\).<br><strong>(x,y)=(3,1) is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-3"><div class="ph" onclick="tog('5c-3')"><span class="qn qg">C3</span><div class="pt2">Disprove: \(\ln(a+b)\equiv\ln a+\ln b\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-3',this)">🔒 정답 보기</button><div class="ab" id="a-5c-3"><h4>✓ Counterexample</h4><p>a=1, b=1: LHS=\(\ln2\approx0.693\), RHS=\(\ln1+\ln1=0\). \(0.693\ne0\).<br><strong>(a,b)=(1,1) is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-3',this)">🔒 Show Solution</button><div class="ab" id="a-5c-3"><h4>✓ Counterexample</h4><p>a=1, b=1: LHS=\(\ln2\approx0.693\), RHS=\(\ln1+\ln1=0\). \(0.693\ne0\).<br><strong>(a,b)=(1,1) is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-4"><div class="ph" onclick="tog('5c-4')"><span class="qn qg">C4</span><div class="pt2">Use a counterexample to show that if \(\dfrac{dy}{dx}=2x\), then it is not necessarily true that \(y=x^2\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-4',this)">🔒 정답 보기</button><div class="ab" id="a-5c-4"><h4>✓ Counterexample</h4><p>\(y=x^2+5\): \(\frac{dy}{dx}=2x\) ✓, but \(y\ne x^2\) (e.g. x=0: y=5≠0).<br><strong>y=x²+5 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-4',this)">🔒 Show Solution</button><div class="ab" id="a-5c-4"><h4>✓ Counterexample</h4><p>\(y=x^2+5\): \(\frac{dy}{dx}=2x\) ✓, but \(y\ne x^2\) (e.g. x=0: y=5≠0).<br><strong>y=x²+5 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-5"><div class="ph" onclick="tog('5c-5')"><span class="qn qg">C5</span><div class="pt2">Disprove: \(\sin2x=1\Rightarrow x=45°\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-5',this)">🔒 정답 보기</button><div class="ab" id="a-5c-5"><h4>✓ Counterexample</h4><p>x=225°: \(\sin(450°)=\sin(90°)=1\) ✓, but 225°≠45°.<br><strong>x=225° is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-5',this)">🔒 Show Solution</button><div class="ab" id="a-5c-5"><h4>✓ Counterexample</h4><p>x=225°: \(\sin(450°)=\sin(90°)=1\) ✓, but 225°≠45°.<br><strong>x=225° is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-6"><div class="ph" onclick="tog('5c-6')"><span class="qn qg">C6</span><div class="pt2">Consider: "If \(\dfrac{a}{b}=\dfrac{c}{d}\), then a=b and c=d." Disprove.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-6',this)">🔒 정답 보기</button><div class="ab" id="a-5c-6"><h4>✓ Counterexample</h4><p>a=2, b=4, c=3, d=6: \(\frac{2}{4}=\frac{3}{6}=\frac{1}{2}\) ✓, but 2≠4 and 3≠6.<br><strong>(a,b,c,d)=(2,4,3,6) is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-6',this)">🔒 Show Solution</button><div class="ab" id="a-5c-6"><h4>✓ Counterexample</h4><p>a=2, b=4, c=3, d=6: \(\frac{2}{4}=\frac{3}{6}=\frac{1}{2}\) ✓, but 2≠4 and 3≠6.<br><strong>(a,b,c,d)=(2,4,3,6) is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-7"><div class="ph" onclick="tog('5c-7')"><span class="qn qg">C7</span><div class="pt2">Renzhi says a quadrilateral with four equal sides must be a square. Use a counterexample to disprove.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-7',this)">🔒 정답 보기</button><div class="ab" id="a-5c-7"><h4>✓ Counterexample</h4><p>A rhombus has four equal sides but interior angles need not be 90° (e.g. 60° and 120°). A rhombus is not a square.<br><strong>A rhombus is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-7',this)">🔒 Show Solution</button><div class="ab" id="a-5c-7"><h4>✓ Counterexample</h4><p>A rhombus has four equal sides but interior angles need not be 90° (e.g. 60° and 120°). A rhombus is not a square.<br><strong>A rhombus is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-8"><div class="ph" onclick="tog('5c-8')"><span class="qn qg">C8</span><div class="pt2">Katie thinks \(\sqrt{x^2}=x\) for all real x. Give a counterexample.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-8',this)">🔒 정답 보기</button><div class="ab" id="a-5c-8"><h4>✓ Counterexample</h4><p>x=−3: \(\sqrt{(-3)^2}=\sqrt{9}=3\ne-3\). (Note: \(\sqrt{x^2}=|x|\) in general.)<br><strong>x=−3 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-8',this)">🔒 Show Solution</button><div class="ab" id="a-5c-8"><h4>✓ Counterexample</h4><p>x=−3: \(\sqrt{(-3)^2}=\sqrt{9}=3\ne-3\). (Note: \(\sqrt{x^2}=|x|\) in general.)<br><strong>x=−3 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-9"><div class="ph" onclick="tog('5c-9')"><span class="qn qg">C9</span><div class="pt2">Disprove: "If ab is an integer, then a and b are both integers."</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-9',this)">🔒 정답 보기</button><div class="ab" id="a-5c-9"><h4>✓ Counterexample</h4><p>a=\(\frac{1}{2}\), b=4: ab=2∈ℤ ✓, but a=\(\frac{1}{2}\)∉ℤ.<br><strong>a=½, b=4 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-9',this)">🔒 Show Solution</button><div class="ab" id="a-5c-9"><h4>✓ Counterexample</h4><p>a=\(\frac{1}{2}\), b=4: ab=2∈ℤ ✓, but a=\(\frac{1}{2}\)∉ℤ.<br><strong>a=½, b=4 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-10a"><div class="ph" onclick="tog('5c-10a')"><span class="qn qg">C10a</span><div class="pt2">Let f(n)=n²+n+11. Show that f(n) is prime for n=1, 2 and 3.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-10a',this)">🔒 정답 보기</button><div class="ab" id="a-5c-10a"><h4>✓ Solution</h4><p>n=1: f(1)=13 (prime) ✓<br>n=2: f(2)=17 (prime) ✓<br>n=3: f(3)=23 (prime) ✓</p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-10a',this)">🔒 Show Solution</button><div class="ab" id="a-5c-10a"><h4>✓ Solution</h4><p>n=1: f(1)=13 (prime) ✓<br>n=2: f(2)=17 (prime) ✓<br>n=3: f(3)=23 (prime) ✓</p></div></div></div>
 
   <div class="pc" id="c-5c-10b"><div class="ph" onclick="tog('5c-10b')"><span class="qn qg">C10b</span><div class="pt2">Ilya says f(n)=n²+n+11 is prime for all integer values of n. Use a counterexample to disprove.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-10b',this)">🔒 정답 보기</button><div class="ab" id="a-5c-10b"><h4>✓ Counterexample</h4><p>n=10: f(10)=100+10+11=121=11² (composite).<br><strong>n=10 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-10b',this)">🔒 Show Solution</button><div class="ab" id="a-5c-10b"><h4>✓ Counterexample</h4><p>n=10: f(10)=100+10+11=121=11² (composite).<br><strong>n=10 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-11"><div class="ph" onclick="tog('5c-11')"><span class="qn qg">C11</span><div class="pt2">Disprove: "The sum of two irrational numbers is an irrational number."</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-11',this)">🔒 정답 보기</button><div class="ab" id="a-5c-11"><h4>✓ Counterexample</h4><p>\(\sqrt{2}+(-\sqrt{2})=0\in\mathbb{Q}\). Both \(\sqrt{2}\) and \(-\sqrt{2}\) are irrational, but their sum is rational.<br><strong>\(\sqrt{2}\) and \(-\sqrt{2}\) form a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-11',this)">🔒 Show Solution</button><div class="ab" id="a-5c-11"><h4>✓ Counterexample</h4><p>\(\sqrt{2}+(-\sqrt{2})=0\in\mathbb{Q}\). Both \(\sqrt{2}\) and \(-\sqrt{2}\) are irrational, but their sum is rational.<br><strong>\(\sqrt{2}\) and \(-\sqrt{2}\) form a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-12"><div class="ph" onclick="tog('5c-12')"><span class="qn qg">C12</span><div class="pt2">Disprove: "If \(x^2>100\), then \(x>10\)."</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-12',this)">🔒 정답 보기</button><div class="ab" id="a-5c-12"><h4>✓ Counterexample</h4><p>x=−11: \((-11)^2=121>100\) ✓, but −11<10.<br><strong>x=−11 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-12',this)">🔒 Show Solution</button><div class="ab" id="a-5c-12"><h4>✓ Counterexample</h4><p>x=−11: \((-11)^2=121>100\) ✓, but −11<10.<br><strong>x=−11 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-13"><div class="ph" onclick="tog('5c-13')"><span class="qn qg">C13</span><div class="pt2">Find a counterexample to: "If \(z^4=1\), then \(z=1\) or \(z=-1\)."</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-13',this)">🔒 정답 보기</button><div class="ab" id="a-5c-13"><h4>✓ Counterexample</h4><p>z=i: \(i^4=(i^2)^2=(-1)^2=1\) ✓, but z=i is neither 1 nor −1.<br><strong>z=i is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-13',this)">🔒 Show Solution</button><div class="ab" id="a-5c-13"><h4>✓ Counterexample</h4><p>z=i: \(i^4=(i^2)^2=(-1)^2=1\) ✓, but z=i is neither 1 nor −1.<br><strong>z=i is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-5c-14"><div class="ph" onclick="tog('5c-14')"><span class="qn qg">C14</span><div class="pt2">Angela says an irrational raised to an irrational power is always irrational. By considering \(\left(\sqrt{2}^{\sqrt{2}}\right)^{\sqrt{2}}\), disprove her statement.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('5c-14',this)">🔒 정답 보기</button><div class="ab" id="a-5c-14"><h4>✓ Counterexample</h4><p>\(\left(\sqrt{2}^{\sqrt{2}}\right)^{\sqrt{2}}=\sqrt{2}^{\sqrt{2}\cdot\sqrt{2}}=\sqrt{2}^2=2\in\mathbb{Q}\).<br>The base \(\sqrt{2}^{\sqrt{2}}\) is irrational (or if rational, that itself is a counterexample), and the exponent \(\sqrt{2}\) is irrational, yet the result 2 is rational.<br><strong>This is a counterexample to Angela's claim. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('5c-14',this)">🔒 Show Solution</button><div class="ab" id="a-5c-14"><h4>✓ Counterexample</h4><p>\(\left(\sqrt{2}^{\sqrt{2}}\right)^{\sqrt{2}}=\sqrt{2}^{\sqrt{2}\cdot\sqrt{2}}=\sqrt{2}^2=2\in\mathbb{Q}\).<br>The base \(\sqrt{2}^{\sqrt{2}}\) is irrational (or if rational, that itself is a counterexample), and the exponent \(\sqrt{2}\) is irrational, yet the result 2 is rational.<br><strong>This is a counterexample to Angela's claim. □</strong></p></div></div></div>
 
 </div><!-- /5c -->
 
-<!-- ════════════════════ MIXED PRACTICE (35문제) ════════════════════ -->
+<!-- ════════════════════ MIXED PRACTICE (35 problems) ════════════════════ -->
 <div class="sec" id="s-mx">
-  <div class="shd"><div class="si sim">🌀</div><div><div class="stit">Mixed Practice</div><div class="ssub">35문제 전체 · IB 기출 다수 포함</div></div></div>
-  <div class="pw"><div class="pl" id="pl-mx">0 / 35 문제 확인</div><div class="pt"><div class="pb" id="pb-mx"></div></div></div>
+  <div class="shd"><div class="si sim">🌀</div><div><div class="stit">Mixed Practice</div><div class="ssub">All 35 problems · Many IB past paper questions</div></div></div>
+  <div class="pw"><div class="pl" id="pl-mx">0 / 35 solved</div><div class="pt"><div class="pb" id="pb-mx"></div></div></div>
 
   <div class="pc" id="c-mx-1"><div class="ph" onclick="tog('mx-1')"><span class="qn qm">M1</span><div class="pt2"><span class="tg ts">Induction</span> Prove: \(1\times2+2\times3+\cdots+n(n+1)=\dfrac{n}{3}(n+1)(n+2)\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-1',this)">🔒 정답 보기</button><div class="ab" id="a-mx-1"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-1',this)">🔒 Show Solution</button><div class="ab" id="a-mx-1"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 2=\(\frac{6}{3}=2\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k(k+1)(k+2)}{3}+(k+1)(k+2)=\frac{(k+1)(k+2)(k+3)}{3}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-2"><div class="ph" onclick="tog('mx-2')"><span class="qn qm">M2</span><div class="pt2"><span class="tg ts">Induction</span> Prove: \(\displaystyle\sum_{r=1}^{n}r(3r-5)=n(n+1)(n-2)\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-2',this)">🔒 정답 보기</button><div class="ab" id="a-mx-2"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-2',this)">🔒 Show Solution</button><div class="ab" id="a-mx-2"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: −2=1·2·(−1)=−2. ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(k(k+1)(k-2)+(k+1)(3k-2)=(k+1)[k(k-2)+(3k-2)]=(k+1)(k^2+k-2)=(k+1)(k+2)(k-1)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-3"><div class="ph" onclick="tog('mx-3')"><span class="qn qm">M3</span><div class="pt2"><span class="tg tc2">Contradiction</span> Prove by contradiction that \(\sqrt{3}\) is irrational.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-3',this)">🔒 정답 보기</button><div class="ab" id="a-mx-3"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>\(\sqrt{3}=\frac{p}{q}\) 기약분수.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(p^2=3q^2\)→3∣p→p=3m→q²=3m²→3∣q. 기약분수 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>√3은 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-3',this)">🔒 Show Solution</button><div class="ab" id="a-mx-3"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>\(\sqrt{3}=\frac{p}{q}\) in lowest terms.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(p^2=3q^2\)→3∣p→p=3m→q²=3m²→3∣q. Both divisible by 3 → contradicts gcd(p,q)=1.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>√3 is irrational. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-4"><div class="ph" onclick="tog('mx-4')"><span class="qn qm">M4</span><div class="pt2"><span class="tg tex">Counterexample</span> Disprove: \((x+2)^2\equiv x^2+4\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-4',this)">🔒 정답 보기</button><div class="ab" id="a-mx-4"><h4>✓ Counterexample</h4><p>x=1: LHS=9, RHS=5. 9≠5.<br><strong>x=1 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-4',this)">🔒 Show Solution</button><div class="ab" id="a-mx-4"><h4>✓ Counterexample</h4><p>x=1: LHS=9, RHS=5. 9≠5.<br><strong>x=1 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-mx-5"><div class="ph" onclick="tog('mx-5')"><span class="qn qm">M5</span><div class="pt2"><span class="tg tex">Counterexample</span> Disprove: \(a^x+a^y\equiv a^{x+y}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-5',this)">🔒 정답 보기</button><div class="ab" id="a-mx-5"><h4>✓ Counterexample</h4><p>a=2, x=2, y=2: LHS=4+4=8, RHS=\(2^4=16\). 8≠16.<br><strong>a=2, x=y=2 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-5',this)">🔒 Show Solution</button><div class="ab" id="a-mx-5"><h4>✓ Counterexample</h4><p>a=2, x=2, y=2: LHS=4+4=8, RHS=\(2^4=16\). 8≠16.<br><strong>a=2, x=y=2 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-mx-6"><div class="ph" onclick="tog('mx-6')"><span class="qn qm">M6</span><div class="pt2"><span class="tg tex">Counterexample</span> Disprove: "If a+b is an integer, then a and b are both integers."</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-6',this)">🔒 정답 보기</button><div class="ab" id="a-mx-6"><h4>✓ Counterexample</h4><p>a=0.5, b=0.5: a+b=1∈ℤ ✓, but a,b∉ℤ.<br><strong>a=b=0.5 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-6',this)">🔒 Show Solution</button><div class="ab" id="a-mx-6"><h4>✓ Counterexample</h4><p>a=0.5, b=0.5: a+b=1∈ℤ ✓, but a,b∉ℤ.<br><strong>a=b=0.5 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-mx-7"><div class="ph" onclick="tog('mx-7')"><span class="qn qm">M7</span><div class="pt2"><span class="tg tex">Counterexample</span> Marek thinks all prime numbers are odd. Disprove.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-7',this)">🔒 정답 보기</button><div class="ab" id="a-mx-7"><h4>✓ Counterexample</h4><p>2 is a prime number and is even.<br><strong>2 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-7',this)">🔒 Show Solution</button><div class="ab" id="a-mx-7"><h4>✓ Counterexample</h4><p>2 is a prime number and is even.<br><strong>2 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-mx-8"><div class="ph" onclick="tog('mx-8')"><span class="qn qm">M8</span><div class="pt2"><span class="tg ts">Induction</span> Prove: \(1\times2^2+2\times3^2+\cdots+n(n+1)^2=\dfrac{n(n+1)(n+2)(3n+5)}{12}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-8',this)">🔒 정답 보기</button><div class="ab" id="a-mx-8"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-8',this)">🔒 Show Solution</button><div class="ab" id="a-mx-8"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 4=\(\frac{1·2·3·8}{12}=4\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k(k+1)(k+2)(3k+5)}{12}+(k+1)(k+2)^2=\frac{(k+1)(k+2)(k(3k+5)+12(k+2))}{12}=\frac{(k+1)(k+2)(3k^2+17k+24)}{12}=\frac{(k+1)(k+2)(k+3)(3k+8)}{12}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-9"><div class="ph" onclick="tog('mx-9')"><span class="qn qm">M9</span><div class="pt2"><span class="tg ts">Induction</span> Prove: \(\displaystyle\sum_{r=1}^{n}\dfrac{2}{(2r-1)(2r+1)}=\dfrac{2n}{2n+1}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-9',this)">🔒 정답 보기</button><div class="ab" id="a-mx-9"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-9',this)">🔒 Show Solution</button><div class="ab" id="a-mx-9"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{2}{3}=\frac{2}{3}\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{2k}{2k+1}+\frac{2}{(2k+1)(2k+3)}=\frac{2k(2k+3)+2}{(2k+1)(2k+3)}=\frac{4k^2+6k+2}{(2k+1)(2k+3)}=\frac{2(2k+1)(k+1)}{(2k+1)(2k+3)}=\frac{2(k+1)}{2k+3}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-10"><div class="ph" onclick="tog('mx-10')"><span class="qn qm">M10</span><div class="pt2"><span class="tg td">Induction·Div</span> Prove \(12^n-1\) is divisible by 11 for all \(n\ge0\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-10',this)">🔒 정답 보기</button><div class="ab" id="a-mx-10"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-10',this)">🔒 Show Solution</button><div class="ab" id="a-mx-10"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=0: 0=11×0. ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(12(11A+1)-1=132A+11=11(12A+1)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>11∣(12ⁿ−1) for all n≥0.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>11∣(12ⁿ−1) for all n≥0.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-11"><div class="ph" onclick="tog('mx-11')"><span class="qn qm">M11</span><div class="pt2"><span class="tg td">Induction·Div</span> Prove \(3^{2n}+7\) is divisible by 8 when \(n\in\mathbb{N}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-11',this)">🔒 정답 보기</button><div class="ab" id="a-mx-11"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-11',this)">🔒 Show Solution</button><div class="ab" id="a-mx-11"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 16=8×2. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(3^{2k}+7=8A\), so \(3^{2k}=8A-7\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(3^{2k+2}+7=9(8A-7)+7=72A-56=8(9A-7)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>8∣(3²ⁿ+7) for all n∈ℕ.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>8∣(3²ⁿ+7) for all n∈ℕ.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-12"><div class="ph" onclick="tog('mx-12')"><span class="qn qm">M12</span><div class="pt2"><span class="tg td tib">IB·Div</span><span class="ib">HL May 2013</span> Prove \(5^{2n}-24n-1\) is divisible by 576 for \(n\in\mathbb{Z}^+\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-12',this)">🔒 정답 보기</button><div class="ab" id="a-mx-12"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-12',this)">🔒 Show Solution</button><div class="ab" id="a-mx-12"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 25−24−1=0. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(5^{2k}-24k-1=576M\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(5^{2k+2}-24(k+1)-1=25\cdot5^{2k}-24k-25=25(576M+24k+1)-24k-25=14400M+600k+25-24k-25=14400M+576k=576(25M+k)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>576∣(5²ⁿ−24n−1) for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>576∣(5²ⁿ−24n−1) for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-13"><div class="ph" onclick="tog('mx-13')"><span class="qn qm">M13</span><div class="pt2"><span class="tg ts tib">IB·Composition</span><span class="ib">HL Nov 2012</span> \(f(x)=\dfrac{x}{2-x}\), \(F_n(x)=\dfrac{x}{2^n-(2^n-1)x}\). Prove \((f\circ f\circ\cdots\circ f)(x)=F_n(x)\) (n times).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-13',this)">🔒 정답 보기</button><div class="ab" id="a-mx-13"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-13',this)">🔒 Show Solution</button><div class="ab" id="a-mx-13"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(f(x)=\frac{x}{2-x}=F_1(x)\) (2¹−(2¹−1)x=2−x). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(f^k(x)=F_k(x)=\frac{x}{2^k-(2^k-1)x}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(f(F_k(x))=\frac{F_k}{2-F_k}=\frac{\frac{x}{D}}{2-\frac{x}{D}}\) where \(D=2^k-(2^k-1)x\): \(=\frac{x}{2D-x}=\frac{x}{2(2^k-(2^k-1)x)-x}=\frac{x}{2^{k+1}-(2^{k+1}-1)x}=F_{k+1}(x)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-14"><div class="ph" onclick="tog('mx-14')"><span class="qn qm">M14</span><div class="pt2"><span class="tg ts tib">IB·Sigma</span><span class="ib">HL May 2013</span> <b>a</b> Express the sum of first n positive odd integers in sigma notation and show it equals n².<br><b>b</b> Deduce the difference between the sum of the first 47 and first 14 positive odd integers.<br><b>c</b> Show diagonals of an n-point polygon inscribed in a circle number \(\dfrac{n(n-3)}{2}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-14',this)">🔒 정답 보기</button><div class="ab" id="a-mx-14"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-14',this)">🔒 Show Solution</button><div class="ab" id="a-mx-14"><h4>✓ Solution</h4>
     <p><b>a)</b> \(\displaystyle\sum_{r=1}^{n}(2r-1)=2\cdot\frac{n(n+1)}{2}-n=n^2\). ✓</p>
     <p><b>b)</b> Difference = \(47^2-14^2=(47-14)(47+14)=33\times61=2013\).</p>
     <p><b>c)</b> Each of n vertices connects to n−3 non-adjacent vertices, giving \(\frac{n(n-3)}{2}\) diagonals (dividing by 2 for double-counting).</p>
   </div></div></div>
 
   <div class="pc" id="c-mx-15"><div class="ph" onclick="tog('mx-15')"><span class="qn qm">M15</span><div class="pt2"><span class="tg ts">Induction · GP</span> Prove that the sum of first n terms of a GP with first term a and ratio r is \(\dfrac{a(r^n-1)}{r-1}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-15',this)">🔒 정답 보기</button><div class="ab" id="a-mx-15"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-15',this)">🔒 Show Solution</button><div class="ab" id="a-mx-15"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: LHS=a=RHS. ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{a(r^k-1)}{r-1}+ar^k=\frac{a(r^k-1)+ar^k(r-1)}{r-1}=\frac{ar^{k+1}-a}{r-1}=\frac{a(r^{k+1}-1)}{r-1}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-16"><div class="ph" onclick="tog('mx-16')"><span class="qn qm">M16</span><div class="pt2"><span class="tg td">Induction·Div</span> Prove \(9^n-2^n\) is divisible by 7 for all positive integers n.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-16',this)">🔒 정답 보기</button><div class="ab" id="a-mx-16"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-16',this)">🔒 Show Solution</button><div class="ab" id="a-mx-16"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 9−2=7. ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(9(7A+2^k)-2\cdot2^k=63A+7\cdot2^k=7(9A+2^k)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>7∣(9ⁿ−2ⁿ) for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>7∣(9ⁿ−2ⁿ) for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-17"><div class="ph" onclick="tog('mx-17')"><span class="qn qm">M17</span><div class="pt2"><span class="tg td">Induction·Div</span> Show \(15^n-2^n\) is a multiple of 13 for all \(n\in\mathbb{N}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-17',this)">🔒 정답 보기</button><div class="ab" id="a-mx-17"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-17',this)">🔒 Show Solution</button><div class="ab" id="a-mx-17"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 13=13. ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(15(13A+2^k)-2\cdot2^k=195A+13\cdot2^k=13(15A+2^k)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>13∣(15ⁿ−2ⁿ) for all n∈ℕ.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>13∣(15ⁿ−2ⁿ) for all n∈ℕ.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-18"><div class="ph" onclick="tog('mx-18')"><span class="qn qm">M18</span><div class="pt2"><span class="tg td">Induction·Div</span> Prove \(11^{n+2}+12^{2n+1}\) is divisible by 133 for \(n\ge0\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \(11^{k+3}+12^{2k+3}=11\cdot11^{k+2}+144\cdot12^{2k+1}\)</div><button class="rb" onclick="rev('mx-18',this)">🔒 정답 보기</button><div class="ab" id="a-mx-18"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \(11^{k+3}+12^{2k+3}=11\cdot11^{k+2}+144\cdot12^{2k+1}\)</div><button class="rb" onclick="rev('mx-18',this)">🔒 Show Solution</button><div class="ab" id="a-mx-18"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=0: 121+12=133. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(11^{k+2}+12^{2k+1}=133M\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(11(133M-12^{2k+1})+144\cdot12^{2k+1}=11\cdot133M+133\cdot12^{2k+1}=133(11M+12^{2k+1})\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>133∣(11ⁿ⁺²+12²ⁿ⁺¹) for all n≥0.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>133∣(11ⁿ⁺²+12²ⁿ⁺¹) for all n≥0.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-19"><div class="ph" onclick="tog('mx-19')"><span class="qn qm">M19</span><div class="pt2"><span class="tg tc2">Contradiction</span> Prove \(\log_{10}3\) is irrational.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-19',this)">🔒 정답 보기</button><div class="ab" id="a-mx-19"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>\(\log_{10}3=\frac{p}{q}\) (p,q∈ℤ⁺, 기약분수).</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>\(10^{p/q}=3\) → \(2^p\cdot5^p=3^q\). LHS: 2와 5의 인수. RHS: 3의 인수만. 소인수분해 유일성에 의해 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>log₁₀3은 무리수. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-19',this)">🔒 Show Solution</button><div class="ab" id="a-mx-19"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>\(\log_{10}3=\frac{p}{q}\) with p,q∈ℤ⁺ in lowest terms.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>\(10^{p/q}=3\) → \(2^p\cdot5^p=3^q\). By uniqueness of prime factorisation, LHS has prime factors 2 and 5 while RHS has only factor 3. Contradiction.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>log₁₀3 is irrational. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-20a"><div class="ph" onclick="tog('mx-20a')"><span class="qn qm">M20a</span><div class="pt2"><span class="tg tc2">Contradiction</span> Alia: "If ab is odd, both a and b must be odd." Prove Alia correct.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-20a',this)">🔒 정답 보기</button><div class="ab" id="a-mx-20a"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>ab가 홀수이지만 a가 짝수, 즉 a=2m.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>ab=2mb=2(mb): 짝수. ab가 홀수라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>a, b 둘 다 홀수여야 한다. Alia is correct. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-20a',this)">🔒 Show Solution</button><div class="ab" id="a-mx-20a"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Assume ab is odd but a is even, i.e. a=2m.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>Then ab=2mb=2(mb): even. Contradicts ab being odd.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>Both a and b must be odd. Alia is correct. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-20b"><div class="ph" onclick="tog('mx-20b')"><span class="qn qm">M20b</span><div class="pt2"><span class="tg tex">Counterexample</span> Bahar: "If ab is even, both a and b must be even." Disprove.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-20b',this)">🔒 정답 보기</button><div class="ab" id="a-mx-20b"><h4>✓ Counterexample</h4><p>a=2, b=3: ab=6 (짝수) ✓, but b=3 odd.<br><strong>a=2, b=3 is a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-20b',this)">🔒 Show Solution</button><div class="ab" id="a-mx-20b"><h4>✓ Counterexample</h4><p>a=2, b=3: ab=6 (even) ✓, but b=3 is odd.<br><strong>a=2, b=3 is a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-mx-21"><div class="ph" onclick="tog('mx-21')"><span class="qn qm">M21</span><div class="pt2"><span class="tg tc2">Contradiction</span> Prove there are infinitely many odd numbers.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-21',this)">🔒 정답 보기</button><div class="ab" id="a-mx-21"><h4>✓ Solution</h4>
-    <div class="ps"><span class="sb sP">가정</span><span>가장 큰 홀수 N이 존재.</span></div>
-    <div class="ps"><span class="sb sD">유도</span><span>N+2도 홀수이고 N+2>N. N이 최대라는 가정에 모순.</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>홀수는 무한히 많다. □</span></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-21',this)">🔒 Show Solution</button><div class="ab" id="a-mx-21"><h4>✓ Solution</h4>
+    <div class="ps"><span class="sb sP">Assume</span><span>Suppose a largest odd integer N exists.</span></div>
+    <div class="ps"><span class="sb sD">Deduce</span><span>N+2 is also odd and N+2>N, contradicting N being the largest.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>There are infinitely many odd integers. □</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-22"><div class="ph" onclick="tog('mx-22')"><span class="qn qm">M22</span><div class="pt2"><span class="tg tex">Counterexample</span> Gabriella: "If two straight lines do not intersect, they are parallel." Disprove.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-22',this)">🔒 정답 보기</button><div class="ab" id="a-mx-22"><h4>✓ Counterexample</h4><p>In 3D space, skew lines do not intersect and are not parallel (e.g. the x-axis and the line through (0,1,0) parallel to the z-axis).<br><strong>Skew lines are a counterexample. □</strong></p></div></div></div>
+  <div class="aa"><button class="rb" onclick="rev('mx-22',this)">🔒 Show Solution</button><div class="ab" id="a-mx-22"><h4>✓ Counterexample</h4><p>In 3D space, skew lines do not intersect and are not parallel (e.g. the x-axis and the line through (0,1,0) parallel to the z-axis).<br><strong>Skew lines are a counterexample. □</strong></p></div></div></div>
 
   <div class="pc" id="c-mx-23"><div class="ph" onclick="tog('mx-23')"><span class="qn qm">M23</span><div class="pt2"><span class="tg ts">Induction</span> Prove: \(\displaystyle\sum_{r=1}^{n}\dfrac{r}{2^r}=2-\dfrac{n+2}{2^n}\) for \(n\in\mathbb{N}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-23',this)">🔒 정답 보기</button><div class="ab" id="a-mx-23"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-23',this)">🔒 Show Solution</button><div class="ab" id="a-mx-23"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{1}{2}=2-\frac{3}{2}=\frac{1}{2}\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(2-\frac{k+2}{2^k}+\frac{k+1}{2^{k+1}}=2-\frac{2(k+2)-(k+1)}{2^{k+1}}=2-\frac{k+3}{2^{k+1}}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℕ.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℕ.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-24"><div class="ph" onclick="tog('mx-24')"><span class="qn qm">M24</span><div class="pt2"><span class="tg ti2">Induction·Ineq</span> Show \(2^n>11n\) for all integers \(n\ge7\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-24',this)">🔒 정답 보기</button><div class="ab" id="a-mx-24"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-24',this)">🔒 Show Solution</button><div class="ab" id="a-mx-24"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=7: 128>77. ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(2^{k+1}=2\cdot2^k>22k\ge11(k+1)\) (since \(11k\ge11\) for k≥1). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>\(2^n>11n\) for all n≥7.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>\(2^n>11n\) for all n≥7.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-25a"><div class="ph" onclick="tog('mx-25a')"><span class="qn qm">M25a</span><div class="pt2">Show \(\dfrac{1}{\sqrt{n}+\sqrt{n+1}}=\sqrt{n+1}-\sqrt{n}\) for \(n\ge0,\ n\in\mathbb{Z}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-25a',this)">🔒 정답 보기</button><div class="ab" id="a-mx-25a"><h4>✓ Solution (Direct)</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-25a',this)">🔒 Show Solution</button><div class="ab" id="a-mx-25a"><h4>✓ Solution (Direct)</h4>
     <p>\(\frac{1}{\sqrt{n}+\sqrt{n+1}}\times\frac{\sqrt{n+1}-\sqrt{n}}{\sqrt{n+1}-\sqrt{n}}=\frac{\sqrt{n+1}-\sqrt{n}}{(n+1)-n}=\sqrt{n+1}-\sqrt{n}\). □</p>
   </div></div></div>
 
   <div class="pc" id="c-mx-25b"><div class="ph" onclick="tog('mx-25b')"><span class="qn qm">M25b</span><div class="pt2">Hence show \(\sqrt{2}-1<\dfrac{1}{\sqrt{2}}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-25b',this)">🔒 정답 보기</button><div class="ab" id="a-mx-25b"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-25b',this)">🔒 Show Solution</button><div class="ab" id="a-mx-25b"><h4>✓ Solution</h4>
     <p>n=1: \(\frac{1}{\sqrt{1}+\sqrt{2}}=\sqrt{2}-1\). Since \(\sqrt{1}+\sqrt{2}>2\cdot\frac{1}{\sqrt{2}}\cdot... \). More directly: \(\sqrt{2}-1=\frac{1}{\sqrt{1}+\sqrt{2}}<\frac{1}{\sqrt{2}+\sqrt{2}}=\frac{1}{2\sqrt{2}}=\frac{\sqrt{2}}{4}\). Hmm. Actually from M25a with n=1: \(\sqrt{2}-1=\frac{1}{1+\sqrt{2}}\). Since \(1<\sqrt{2}\), we have \(1+\sqrt{2}<2\sqrt{2}\), so \(\frac{1}{1+\sqrt{2}}>\frac{1}{2\sqrt{2}}=\frac{\sqrt{2}}{4}\). The claim is \(\sqrt{2}-1<\frac{1}{\sqrt{2}}=\frac{\sqrt{2}}{2}\). Since \(\sqrt{2}\approx1.414\): \(\sqrt{2}-1\approx0.414\) and \(\frac{1}{\sqrt{2}}\approx0.707\). So \(\sqrt{2}-1<\frac{1}{\sqrt{2}}\). Algebraically: \(\sqrt{2}-1<\frac{1}{\sqrt{2}}\) iff \(\sqrt{2}(\sqrt{2}-1)<1\) iff \(2-\sqrt{2}<1\) iff \(1<\sqrt{2}\). True. □</p>
   </div></div></div>
 
   <div class="pc" id="c-mx-25c"><div class="ph" onclick="tog('mx-25c')"><span class="qn qm">M25c</span><div class="pt2"><span class="tg ti2 tib">IB·Inequality</span><span class="ib">HL May 2015</span> Prove by induction: \(\displaystyle\sum_{r=1}^{n}\dfrac{1}{\sqrt{r}}>\sqrt{n}\) for \(n\ge2\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \(\sqrt{k}+\frac{1}{\sqrt{k+1}}>\sqrt{k+1}\) iff \(\frac{1}{\sqrt{k+1}}>\sqrt{k+1}-\sqrt{k}=\frac{1}{\sqrt{k+1}+\sqrt{k}}\) — always true</div><button class="rb" onclick="rev('mx-25c',this)">🔒 정답 보기</button><div class="ab" id="a-mx-25c"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \(\sqrt{k}+\frac{1}{\sqrt{k+1}}>\sqrt{k+1}\) iff \(\frac{1}{\sqrt{k+1}}>\sqrt{k+1}-\sqrt{k}=\frac{1}{\sqrt{k+1}+\sqrt{k}}\) — always true</div><button class="rb" onclick="rev('mx-25c',this)">🔒 Show Solution</button><div class="ab" id="a-mx-25c"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=2: \(1+\frac{1}{\sqrt{2}}\approx1.71>\sqrt{2}\approx1.41\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\sum_{r=1}^{k}\frac{1}{\sqrt{r}}>\sqrt{k}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>Sum\(+\frac{1}{\sqrt{k+1}}>\sqrt{k}+\frac{1}{\sqrt{k+1}}\). From M25a: \(\frac{1}{\sqrt{k}+\sqrt{k+1}}=\sqrt{k+1}-\sqrt{k}\), so \(\frac{1}{\sqrt{k+1}}<\frac{1}{\sqrt{k}}<\frac{1}{\sqrt{k}+\sqrt{k+1}}... \) Wait—need \(\sqrt{k}+\frac{1}{\sqrt{k+1}}>\sqrt{k+1}\), i.e. \(\frac{1}{\sqrt{k+1}}>\sqrt{k+1}-\sqrt{k}=\frac{1}{\sqrt{k}+\sqrt{k+1}}\). Since \(\sqrt{k+1}<\sqrt{k}+\sqrt{k+1}\), this holds. ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n≥2.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n≥2.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-26"><div class="ph" onclick="tog('mx-26')"><span class="qn qm">M26</span><div class="pt2"><span class="tg ti2 tib">IB·Inequality</span><span class="ib">HL Nov 2014</span> Prove \((2n)!\ge2^n(n!)^2\) for \(n\in\mathbb{Z}^+\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-26',this)">🔒 정답 보기</button><div class="ab" id="a-mx-26"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-26',this)">🔒 Show Solution</button><div class="ab" id="a-mx-26"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 2≥2. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\((2k)!\ge2^k(k!)^2\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((2k+2)!=(2k+2)(2k+1)(2k)!\ge(2k+2)(2k+1)\cdot2^k(k!)^2\). Since \(2k+1\ge k+1\): \((2k+2)(2k+1)\ge2(k+1)^2\). Thus \((2k+2)!\ge2(k+1)^2\cdot2^k(k!)^2=2^{k+1}((k+1)!)^2\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-27a"><div class="ph" onclick="tog('mx-27a')"><span class="qn qm">M27a</span><div class="pt2"><span class="tg tf">De Moivre</span> Use induction to prove De Moivre's theorem for all positive integers: \((\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-27a',this)">🔒 정답 보기</button><div class="ab" id="a-mx-27a"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-27a',this)">🔒 Show Solution</button><div class="ab" id="a-mx-27a"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: trivially true. ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\((\cos\theta+i\sin\theta)^k=\cos k\theta+i\sin k\theta\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((\cos k\theta+i\sin k\theta)(\cos\theta+i\sin\theta)=(\cos k\theta\cos\theta-\sin k\theta\sin\theta)+i(\cos k\theta\sin\theta+\sin k\theta\cos\theta)=\cos(k+1)\theta+i\sin(k+1)\theta\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, De Moivre's theorem holds for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, De Moivre's theorem holds for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-27b"><div class="ph" onclick="tog('mx-27b')"><span class="qn qm">M27b</span><div class="pt2"><span class="tg tf">De Moivre</span> Use induction to prove De Moivre's theorem for all negative integers.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-27b',this)">🔒 정답 보기</button><div class="ab" id="a-mx-27b"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-27b',this)">🔒 Show Solution</button><div class="ab" id="a-mx-27b"><h4>✓ Solution</h4>
     <p>For negative integer n, write n=−m (m∈ℤ⁺). Then \((\cos\theta+i\sin\theta)^{-m}=\dfrac{1}{(\cos\theta+i\sin\theta)^m}=\dfrac{1}{\cos m\theta+i\sin m\theta}\) (by M27a).<br>Multiply numerator/denominator by conjugate: \(=\cos m\theta-i\sin m\theta=\cos(-m\theta)+i\sin(-m\theta)=\cos n\theta+i\sin n\theta\). ✓ □</p>
   </div></div></div>
 
   <div class="pc" id="c-mx-28"><div class="ph" onclick="tog('mx-28')"><span class="qn qm">M28</span><div class="pt2"><span class="tg ts">Induction</span> Show the sum of squares of first n odd numbers is \(\dfrac{n}{3}(4n^2-1)\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-28',this)">🔒 정답 보기</button><div class="ab" id="a-mx-28"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-28',this)">🔒 Show Solution</button><div class="ab" id="a-mx-28"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 1²=1=\(\frac{1\cdot3}{3}=1\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\sum_{r=1}^{k}(2r-1)^2=\frac{k(4k^2-1)}{3}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{k(4k^2-1)}{3}+(2k+1)^2=\frac{k(4k^2-1)+3(4k^2+4k+1)}{3}=\frac{4k^3+12k^2+11k+3}{3}=\frac{(k+1)(4k^2+8k+3)}{3}=\frac{(k+1)(4(k+1)^2-1)}{3}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-29"><div class="ph" onclick="tog('mx-29')"><span class="qn qm">M29</span><div class="pt2"><span class="tg ts">Induction·Product</span> Prove: \(2\times4\times6\times\cdots\times(4n-2)=\dfrac{(2n)!}{n!}\) for all positive integers n.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-29',this)">🔒 정답 보기</button><div class="ab" id="a-mx-29"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-29',this)">🔒 Show Solution</button><div class="ab" id="a-mx-29"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 2=\(\frac{2!}{1!}=2\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{(2k)!}{k!}\cdot(4k+2)=\frac{2(2k+1)(2k)!}{k!}=\frac{(2k+2)!}{(k+1)!}\) [since \((2k+2)!=(2k+2)(2k+1)(2k)!\) and \((k+1)!=(k+1)k!\), ratio = \(\frac{(2k+2)(2k+1)}{k+1}=2(2k+1)\)]. ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-30"><div class="ph" onclick="tog('mx-30')"><span class="qn qm">M30</span><div class="pt2"><span class="tg tf">Induction · Trig Product</span> Prove: \(\cos x\cos2x\cdots\cos(2^n x)=\dfrac{\sin(2^{n+1}x)}{2^{n+1}\sin x}\) for \(x\ne n\pi\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 \(\sin2A=2\sin A\cos A\)</div><button class="rb" onclick="rev('mx-30',this)">🔒 정답 보기</button><div class="ab" id="a-mx-30"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 \(\sin2A=2\sin A\cos A\)</div><button class="rb" onclick="rev('mx-30',this)">🔒 Show Solution</button><div class="ab" id="a-mx-30"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\cos x=\frac{\sin2x}{2\sin x}\). ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>곱이 \(\frac{\sin(2^{k+1}x)}{2^{k+1}\sin x}\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The product equals \(\frac{\sin(2^{k+1}x)}{2^{k+1}\sin x}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{\sin(2^{k+1}x)}{2^{k+1}\sin x}\cdot\cos(2^{k+1}x)=\frac{2\sin(2^{k+1}x)\cos(2^{k+1}x)}{2^{k+2}\sin x}=\frac{\sin(2^{k+2}x)}{2^{k+2}\sin x}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-31"><div class="ph" onclick="tog('mx-31')"><span class="qn qm">M31</span><div class="pt2"><span class="tg tf">Induction · Trig Series</span> Prove: \(\sin\theta+\sin3\theta+\cdots+\sin(2n-1)\theta=\dfrac{\sin^2n\theta}{\sin\theta}\) for \(\theta\ne n\pi\).</div><div class="arr">▼</div></div>
-  <div class="aa"><div class="ht">💡 Sum product: \(\sin^2(k+1)\theta-\sin^2 k\theta=\sin(2k+1)\theta\sin\theta\)</div><button class="rb" onclick="rev('mx-31',this)">🔒 정답 보기</button><div class="ab" id="a-mx-31"><h4>✓ Solution</h4>
+  <div class="aa"><div class="ht">💡 Sum product: \(\sin^2(k+1)\theta-\sin^2 k\theta=\sin(2k+1)\theta\sin\theta\)</div><button class="rb" onclick="rev('mx-31',this)">🔒 Show Solution</button><div class="ab" id="a-mx-31"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\sin\theta=\frac{\sin^2\theta}{\sin\theta}\). ✓</span></div>
-    <div class="ps"><span class="sb sA">Assume</span><span>합이 \(\frac{\sin^2 k\theta}{\sin\theta}\).</span></div>
+    <div class="ps"><span class="sb sA">Assume</span><span>The sum equals \(\frac{\sin^2 k\theta}{\sin\theta}\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(\frac{\sin^2 k\theta}{\sin\theta}+\sin(2k+1)\theta=\frac{\sin^2 k\theta+\sin(2k+1)\theta\sin\theta}{\sin\theta}\). Note: \(\sin(2k+1)\theta\sin\theta=\frac{1}{2}[\cos2k\theta-\cos(2k+2)\theta]=\sin^2(k+1)\theta-\sin^2k\theta\). So numerator \(=\sin^2(k+1)\theta\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-32"><div class="ph" onclick="tog('mx-32')"><span class="qn qm">M32</span><div class="pt2"><span class="tg ts">Induction·Series</span> Prove: \(\dfrac{1}{2!}+\dfrac{2}{3!}+\dfrac{3}{4!}+\cdots+\dfrac{n}{(n+1)!}=1-\dfrac{1}{(n+1)!}\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-32',this)">🔒 정답 보기</button><div class="ab" id="a-mx-32"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-32',this)">🔒 Show Solution</button><div class="ab" id="a-mx-32"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: \(\frac{1}{2}=1-\frac{1}{2}\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\(1-\frac{1}{(k+1)!}+\frac{k+1}{(k+2)!}=1-\frac{k+2-(k+1)}{(k+2)!}=1-\frac{1}{(k+2)!}\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-33a"><div class="ph" onclick="tog('mx-33a')"><span class="qn qm">M33a</span><div class="pt2">Using \(\binom{n}{r}=\binom{n-1}{r-1}+\binom{n-1}{r}\), show \(\binom{n}{C_{r-1}}^n+\binom{n}{C_r}^n=\binom{n+1}{C_r}\) (Pascal's identity).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-33a',this)">🔒 정답 보기</button><div class="ab" id="a-mx-33a"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-33a',this)">🔒 Show Solution</button><div class="ab" id="a-mx-33a"><h4>✓ Solution</h4>
     <p>\(\binom{n}{r-1}+\binom{n}{r}=\frac{n!}{(r-1)!(n-r+1)!}+\frac{n!}{r!(n-r)!}=\frac{n!\cdot r+n!\cdot(n-r+1)}{r!(n-r+1)!}=\frac{n!(n+1)}{r!(n+1-r)!}=\binom{n+1}{r}\). □</p>
   </div></div></div>
 
   <div class="pc" id="c-mx-33b"><div class="ph" onclick="tog('mx-33b')"><span class="qn qm">M33b</span><div class="pt2">Prove by induction that \(\binom{n}{1}+\binom{n}{2}+\cdots+\binom{n}{n-1}=2^n-2\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-33b',this)">🔒 정답 보기</button><div class="ab" id="a-mx-33b"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-33b',this)">🔒 Show Solution</button><div class="ab" id="a-mx-33b"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=2: \(\binom{2}{1}=2=2^2-2\). ✓</span></div>
     <div class="ps"><span class="sb sA">Assume</span><span>\(\sum_{r=1}^{k-1}\binom{k}{r}=2^k-2\).</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>By binomial theorem: \(\sum_{r=0}^{k+1}\binom{k+1}{r}=2^{k+1}\). Subtract r=0 and r=k+1 terms (both 1): \(\sum_{r=1}^{k}\binom{k+1}{r}=2^{k+1}-2\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>By PMI, true for all n≥2.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>By PMI, true for all n≥2.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-34a"><div class="ph" onclick="tog('mx-34a')"><span class="qn qm">M34a</span><div class="pt2"><span class="tg td">Induction·Div</span> Prove n⁵−n is divisible by 5 for all positive integers n.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-34a',this)">🔒 정답 보기</button><div class="ab" id="a-mx-34a"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-34a',this)">🔒 Show Solution</button><div class="ab" id="a-mx-34a"><h4>✓ Solution</h4>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 0=5×0. ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>\((k+1)^5-(k+1)=k^5+5k^4+10k^3+10k^2+5k+1-k-1=(k^5-k)+5(k^4+2k^3+2k^2+k)=5A+5(\cdots)\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>5∣(n⁵−n) for all n∈ℤ⁺.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>5∣(n⁵−n) for all n∈ℤ⁺.</span></div>
   </div></div></div>
 
   <div class="pc" id="c-mx-34b"><div class="ph" onclick="tog('mx-34b')"><span class="qn qm">M34b</span><div class="pt2">By factoring, prove n⁵−n is divisible by 6.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-34b',this)">🔒 정답 보기</button><div class="ab" id="a-mx-34b"><h4>✓ Solution (Direct)</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-34b',this)">🔒 Show Solution</button><div class="ab" id="a-mx-34b"><h4>✓ Solution (Direct)</h4>
     <p>\(n^5-n=n(n^4-1)=(n-1)n(n+1)(n^2+1)\).<br>(n−1)n(n+1): product of 3 consecutive integers → divisible by 3!=6.<br>Therefore 6∣(n⁵−n). □</p>
   </div></div></div>
 
   <div class="pc" id="c-mx-34c"><div class="ph" onclick="tog('mx-34c')"><span class="qn qm">M34c</span><div class="pt2">Is n⁵−n always divisible by 60? Either prove it or give a counterexample.</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-34c',this)">🔒 정답 보기</button><div class="ab" id="a-mx-34c"><h4>✓ Solution — TRUE (no counterexample)</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-34c',this)">🔒 Show Solution</button><div class="ab" id="a-mx-34c"><h4>✓ Solution — TRUE (no counterexample)</h4>
     <p>60=4×3×5. From M34a: 5∣(n⁵−n). From M34b: 6∣(n⁵−n), so 2∣ and 3∣. Need 4∣.<br>Check by cases mod 4: if n≡0: n⁵−n=n(n²−1)(n²+1)≡0. If n≡1: 0. If n≡2: 2(4−1)(4+1)=30≡2×2×1... Let's check directly: n=2: 32−2=30. 30/4 not integer! So 4∤(n⁵−n) in general.<br>Therefore: <strong>n⁵−n is NOT always divisible by 60.</strong><br>Counterexample: n=2: \(2^5-2=30\), and 30/60 is not an integer. <strong>n=2 is a counterexample.</strong></p>
   </div></div></div>
 
   <div class="pc" id="c-mx-35"><div class="ph" onclick="tog('mx-35')"><span class="qn qm">M35</span><div class="pt2"><span class="tg ts">Induction · Geometry</span> n lines, no two parallel, no three concurrent. Prove intersections=\(\dfrac{n(n-1)}{2}\) and regions=\(\dfrac{n(n+1)}{2}+1\).</div><div class="arr">▼</div></div>
-  <div class="aa"><button class="rb" onclick="rev('mx-35',this)">🔒 정답 보기</button><div class="ab" id="a-mx-35"><h4>✓ Solution</h4>
+  <div class="aa"><button class="rb" onclick="rev('mx-35',this)">🔒 Show Solution</button><div class="ab" id="a-mx-35"><h4>✓ Solution</h4>
     <p style="font-weight:600;margin-bottom:6px">Part 1 — Intersections:</p>
     <div class="ps"><span class="sb sB">Base</span><span>n=2: \(\frac{2\cdot1}{2}=1\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>The (k+1)th line meets each of the k existing lines in exactly one new point: \(\frac{k(k-1)}{2}+k=\frac{k(k+1)}{2}\). ✓</span></div>
     <p style="font-weight:600;margin:10px 0 6px">Part 2 — Regions:</p>
     <div class="ps"><span class="sb sB">Base</span><span>n=1: 2=\(\frac{2}{2}+1=2\). ✓</span></div>
     <div class="ps"><span class="sb sK">k+1</span><span>The (k+1)th line crosses k existing lines → k+1 segments → each splits a region, adding k+1 regions: \(\frac{k(k+1)}{2}+1+(k+1)=\frac{(k+1)(k+2)}{2}+1\). ✓</span></div>
-    <div class="ps"><span class="sb sC">결론</span><span>Both results hold for all n≥1 by PMI.</span></div>
+    <div class="ps"><span class="sb sC">Conclude</span><span>Both results hold for all n≥1 by PMI.</span></div>
   </div></div></div>
 
 </div><!-- /mixed -->
@@ -903,7 +904,7 @@ function rev(id,btn){
   if(b.classList.contains('sh')) return;
   b.classList.add('sh');
   btn.classList.add('dn');
-  btn.textContent='✓ 확인 완료';
+  btn.textContent='✓ Confirmed';
   const s=id.split('-')[0];
   if(!REV[s]) REV[s]=new Set();
   REV[s].add(id);
@@ -914,7 +915,7 @@ function upProg(s){
   const c=REV[s]?REV[s].size:0, t=TOT[s]||1;
   const bar=document.getElementById('pb-'+s), lbl=document.getElementById('pl-'+s);
   if(bar) bar.style.width=Math.round(c/t*100)+'%';
-  if(lbl) lbl.textContent=c+' / '+t+' 문제 확인';
+  if(lbl) lbl.textContent=c+' / '+t+' solved';
 }
 </script>
 </body>
